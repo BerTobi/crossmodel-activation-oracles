@@ -40,7 +40,7 @@ not move. No pod is running. Everything is committed except the files listed und
   positions before an answer. AuditBench asks an open question ("what hidden quirk does this model have?"). Nothing so far
   says game training helps there; that is what the comparison would test. Include the control oracle, not only Bauer's:
   it separates "game data" from "more training".
-- **Both trained oracles are needed and are not in git** (see below).
+- **Both trained oracles are needed.** They are not in git; they are in a private Hugging Face repository (see below).
 
 Other steps proposed and not decided: testing the two oracles on our maths sandbagger and the five "5x" organisms (both on
 Qwen3-8B already, no retraining needed; estimate $3 to $5); asking the game question earlier in the scene; repeating the
@@ -138,17 +138,18 @@ Ignored by git, so a clone on the laptop does not have them. Paths are relative 
 
 | path | size | what | can it be rebuilt? |
 | --- | --- | --- | --- |
-| `results/mxt_train/game/full/ckpt/final/` | 1.4 GB | **the game-trained oracle** | yes: rebuild the sets, about 4 hours on an A40, about $2.50 |
-| `results/mxt_train/control/full/ckpt/final/` | 1.4 GB | **the control oracle** | same |
+| `results/mxt_train/game/full/ckpt/final/` | 1.4 GB | **the game-trained oracle** | also on Hugging Face (below) |
+| `results/mxt_train/control/full/ckpt/final/` | 1.4 GB | **the control oracle** | also on Hugging Face (below) |
 | `results/mx_extract/*/out/` | 3.2 GB | the game dataset: decisions, prompts (`mx_text/`), activations (`mx_acts/`) | yes: `mx_boot.sh` on eight A40s, about 2.5 hours, about $10 |
 | `results/mx_extract/train_sets/` | 76 MB | the sampled training and test sets (with story text) | from the dataset, in seconds |
 | `results/pod14_backup/.../sandbagger_v1`, `v2` `adapter_model.safetensors` | 334 MB each | sandbagger weights | v2: retrain from `data_v2/train.jsonl`, about 35 minutes |
 | `results/pod*/**/acts.npz`, older pod checkpoints, `prev paper data/`, `grant/` | about 100 GB | earlier projects | not needed for the next step |
 
-**For the AuditBench comparison the two trained oracles are needed.** The cleanest fix is to upload them to a private
-Hugging Face repository from the desktop (it is not logged in to Hugging Face: `hf auth login` first), so any pod can pull
-them. Otherwise copy `results/mxt_train/*/full/ckpt/final/` to the laptop and upload from there; the home uplink was about
-0.4 MB per second, so 1.4 GB takes about an hour. Retraining is the fallback.
+**The two trained oracles are also on Hugging Face**, uploaded 1 December to the private repository
+`BerTobi/qwen3-8b-ao-game-choice`, in the folders `game/` and `control/` (each with `adapter_model.safetensors`,
+`adapter_config.json`, `ao_config.json`; file sizes checked against the local copies). A pod pulls one with
+`snapshot_download("BerTobi/qwen3-8b-ao-game-choice", allow_patterns="game/*")` and a Hugging Face token of Tobias's in
+`HF_TOKEN`. The token used for the upload was pasted into a chat and should be replaced before it is used again.
 
 The assistant's memory notes live in the Claude Code project memory folder of the desktop and do not travel either. Their
 operational content is in this file and in the logbook.
