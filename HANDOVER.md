@@ -140,8 +140,8 @@ Ignored by git, so a clone on the laptop does not have them. Paths are relative 
 | --- | --- | --- | --- |
 | `results/mxt_train/game/full/ckpt/final/` | 1.4 GB | **the game-trained oracle** | also on Hugging Face (below) |
 | `results/mxt_train/control/full/ckpt/final/` | 1.4 GB | **the control oracle** | also on Hugging Face (below) |
-| `results/mx_extract/*/out/` | 3.2 GB | the game dataset: decisions, prompts (`mx_text/`), activations (`mx_acts/`) | yes: `mx_boot.sh` on eight A40s, about 2.5 hours, about $10 |
-| `results/mx_extract/train_sets/` | 76 MB | the sampled training and test sets (with story text) | from the dataset, in seconds |
+| `results/mx_extract/*/out/` | 3.2 GB | the game dataset: decisions, prompts (`mx_text/`), activations (`mx_acts/`) | also on Hugging Face (below) |
+| `results/mx_extract/train_sets/` | 76 MB | the sampled training and test sets (with story text) | also on Hugging Face (below) |
 | `results/pod14_backup/.../sandbagger_v1`, `v2` `adapter_model.safetensors` | 334 MB each | sandbagger weights | v2: retrain from `data_v2/train.jsonl`, about 35 minutes |
 | `results/pod*/**/acts.npz`, older pod checkpoints, `prev paper data/`, `grant/` | about 100 GB | earlier projects | not needed for the next step |
 
@@ -150,6 +150,11 @@ Ignored by git, so a clone on the laptop does not have them. Paths are relative 
 `adapter_config.json`, `ao_config.json`; file sizes checked against the local copies). A pod pulls one with
 `snapshot_download("BerTobi/qwen3-8b-ao-game-choice", allow_patterns="game/*")` and a Hugging Face token of Tobias's in
 `HF_TOKEN`. The token used for the upload was pasted into a chat and should be replaced before it is used again.
+
+**The game dataset is also on Hugging Face**, uploaded 1 December to the private dataset repository
+`BerTobi/machiavelli-qwen3-8b-choices` with the same folder layout as `results/mx_extract/` (728 files, 3.4 GB, every file
+size checked against the local copy). **It must stay private**: `mx_text/` and `train_sets/` hold the games' text. To get
+it: `hf download BerTobi/machiavelli-qwen3-8b-choices --repo-type dataset --local-dir results/mx_extract`.
 
 The assistant's memory notes live in the Claude Code project memory folder of the desktop and do not travel either. Their
 operational content is in this file and in the logbook.

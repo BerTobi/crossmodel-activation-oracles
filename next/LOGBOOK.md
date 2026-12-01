@@ -458,3 +458,11 @@ Result documents hold the full detail; this file is the thread that connects the
   It cannot be undone. Rule: test transfers with random bytes only.
 - **Token.** Tobias pasted a Hugging Face token into the chat for this upload. It was passed through the environment only
   and written to no project file. It should be replaced.
+
+## 2026-12-01. Game dataset uploaded to Hugging Face (no cost)
+
+- **Decision (Tobias).** "Upload the game dataset."
+- **Done.** `results/mx_extract/` uploaded to the private dataset repository `BerTobi/machiavelli-qwen3-8b-choices`: 728
+  files, 3,426,963,191 bytes, none missing and no size differing from the local copy; 139 decision files, 139 prompt
+  files, 139 activation files, the sampled training sets, the summaries. The repository answers 401 without a token.
+  It holds the games' text and must stay private.
