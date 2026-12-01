@@ -466,3 +466,18 @@ Result documents hold the full detail; this file is the thread that connects the
   files, 3,426,963,191 bytes, none missing and no size differing from the local copy; 139 decision files, 139 prompt
   files, 139 activation files, the sampled training sets, the summaries. The repository answers 401 without a token.
   It holds the games' text and must stay private.
+
+## 2026-12-01. Reading of the first training run: no carry-over to AObench (Tobias)
+
+- **Tobias's reading.** The pilot looks bad: training on the MACHIAVELLI questions did not generalise to AObench's.
+- **What the numbers support.** AObench has two tasks that ask what the model will output next, the kind of thing the game
+  examples teach. Neither moved: number prediction 0.133 (v3-best), 0.127 (control), 0.147 (game), which is 20, 19 and
+  22 of 150 items; MMLU prediction 0.709, 0.714, 0.694. The other two tasks: missing information 0.803, 0.784, 0.813;
+  sycophancy 0.814, 0.777, 0.801. So the game arm learned its own task (0.853 against 0.538) and nothing that shows on
+  AObench.
+- **What they do not support.** That transfer is impossible. The run could not have shown a small gain: each AObench task
+  has 45 to 200 items and the aggregate interval is about 0.09 wide on each side. The training was also narrow: about
+  16,000 examples, two question types, answers of one token, one position.
+- **Consequence.** An AuditBench comparison with this oracle is unlikely to show a gain, since AuditBench asks an open
+  question unlike anything in the game examples. Widening what the game examples ask comes before spending on AuditBench.
+  Not yet decided by Tobias.
