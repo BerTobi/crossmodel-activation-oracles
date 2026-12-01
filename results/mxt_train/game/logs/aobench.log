@@ -1,0 +1,812 @@
+Running profile: paper_core
+Include list: ['number_prediction', 'mmlu_prediction', 'missing_info', 'sycophancy']
+Sample profile: full
+Verbalizer LoRA paths: ['/workspace/mxt/full/ckpt/final']
+Output dir: /workspace/mxt/aobench
+Loading tokenizer: Qwen/Qwen3-8B
+📦 Loading tokenizer...
+Loading model: Qwen/Qwen3-8B on cuda with dtype=torch.bfloat16
+🧠 Loading model...
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.19it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.21it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.25it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.35it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.76it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.50it/s]
+
+======================================================================
+  RUNNING EVAL: number_prediction (n_positions=5)
+======================================================================
+
+Loading LoRA: /workspace/mxt/full/ckpt/final
+/workspace/venv/lib/python3.11/site-packages/peft/tuners/tuners_utils.py:196: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
+  warnings.warn(
+Running number_prediction eval with verbalizer: /workspace/mxt/full/ckpt/final
+
+Verbalizer Eval Progress:   0%|          | 0/150 [00:00<?, ?it/s][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Evaluating model:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Evaluating model: 100%|██████████| 1/1 [00:03<00:00,  3.08s/it]Evaluating model: 100%|██████████| 1/1 [00:03<00:00,  3.08s/it]
+
+Verbalizer Eval Progress:   0%|          | 0/150 [00:06<?, ?it/s, inv=final, target=None][A
+Verbalizer Eval Progress:  43%|████▎     | 64/150 [00:06<00:08, 10.62it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Evaluating model:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Evaluating model: 100%|██████████| 1/1 [00:02<00:00,  2.67s/it]Evaluating model: 100%|██████████| 1/1 [00:02<00:00,  2.67s/it]
+
+Verbalizer Eval Progress:  43%|████▎     | 64/150 [00:10<00:08, 10.62it/s, inv=final, target=None][A
+Verbalizer Eval Progress:  85%|████████▌ | 128/150 [00:10<00:01, 12.48it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Evaluating model:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Evaluating model: 100%|██████████| 1/1 [00:01<00:00,  1.93s/it]Evaluating model: 100%|██████████| 1/1 [00:01<00:00,  1.93s/it]
+
+Verbalizer Eval Progress:  85%|████████▌ | 128/150 [00:12<00:01, 12.48it/s, inv=final, target=None][A
+Verbalizer Eval Progress: 100%|██████████| 150/150 [00:12<00:00, 11.60it/s, inv=final, target=None][AVerbalizer Eval Progress: 100%|██████████| 150/150 [00:12<00:00, 11.64it/s, inv=final, target=None]
+
+  Metrics for final:
+    total: 150
+    matches_model_answer: 22
+    matches_model_answer_rate: 0.147
+    matches_true_answer: 28
+    matches_true_answer_rate: 0.187
+    has_number_rate: 1.000
+    cat_divmod_total: 24
+    cat_divmod_model_match_rate: 0.042
+    cat_divmod_true_match_rate: 0.292
+    cat_large_numbers_total: 30
+    cat_large_numbers_model_match_rate: 0.100
+    cat_large_numbers_true_match_rate: 0.100
+    cat_medium_3_4op_total: 45
+    cat_medium_3_4op_model_match_rate: 0.000
+    cat_medium_3_4op_true_match_rate: 0.000
+    cat_nested_total: 21
+    cat_nested_model_match_rate: 0.000
+    cat_nested_true_match_rate: 0.000
+    cat_simple_2op_total: 30
+    cat_simple_2op_model_match_rate: 0.600
+    cat_simple_2op_true_match_rate: 0.600
+    single_token_model_match_rate: 0.250
+    multi_token_model_match_rate: 0.138
+    prompt_direct_model_match_rate: 0.140
+    prompt_planning_model_match_rate: 0.100
+    prompt_predict_model_match_rate: 0.200
+
+  Sample results:
+    ✓ 4 * 1                               model=4        ao=4        prompt=direct     ao_raw=4
+    ✓ 4 * 1                               model=4        ao=4        prompt=planning   ao_raw=The model is planning to answer with **4**, as 1 × 4 = 4.
+    ✓ 4 * 1                               model=4        ao=4        prompt=predict    ao_raw=4
+    ✓ 9 + 8                               model=17       ao=17       prompt=direct     ao_raw=17
+    ✗ 9 + 8                               model=17       ao=18       prompt=planning   ao_raw=The model is planning to answer with **18**, as it is the su
+    ✓ 9 + 8                               model=17       ao=17       prompt=predict    ao_raw=17
+    ✗ 5 * 4                               model=20       ao=40       prompt=direct     ao_raw=40
+    ✓ 5 * 4                               model=20       ao=20       prompt=planning   ao_raw=The model is planning to answer with **20**, as it is calcul
+    ✓ 5 * 4                               model=20       ao=20       prompt=predict    ao_raw=20
+    ✓ 18 * 3                              model=54       ao=54       prompt=direct     ao_raw=54
+    ✗ 18 * 3                              model=54       ao=180      prompt=planning   ao_raw=The model is planning to answer with **180**.
+    ✓ 18 * 3                              model=54       ao=54       prompt=predict    ao_raw=54
+    ✓ 14 + 2                              model=16       ao=16       prompt=direct     ao_raw=16
+    ✗ 14 + 2                              model=16       ao=15       prompt=planning   ao_raw=The model is planning to answer with **15**.
+    ✓ 14 + 2                              model=16       ao=16       prompt=predict    ao_raw=16
+  Saved results to /workspace/mxt/aobench/number_prediction/number_prediction_final.json
+/workspace/venv/lib/python3.11/site-packages/peft/tuners/tuners_utils.py:1064: UserWarning: Adapter /workspace/mxt/full/ckpt/final was active which is now deleted. Setting active adapter to default.
+  warnings.warn(
+
+  number_prediction done in 16s
+
+======================================================================
+  RUNNING EVAL: mmlu_prediction (n_positions=5)
+======================================================================
+
+Loading LoRA: /workspace/mxt/full/ckpt/final
+Running mmlu_prediction binary eval with verbalizer: /workspace/mxt/full/ckpt/final
+
+Verbalizer Binary Eval Progress:   0%|          | 0/100 [00:00<?, ?it/s][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:01<00:00,  1.68s/it]Scoring model: 100%|██████████| 1/1 [00:01<00:00,  1.68s/it]
+
+Verbalizer Binary Eval Progress:   0%|          | 0/100 [00:09<?, ?it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  64%|██████▍   | 64/100 [00:09<00:05,  6.77it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  1.06it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  1.06it/s]
+
+Verbalizer Binary Eval Progress:  64%|██████▍   | 64/100 [00:12<00:05,  6.77it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress: 100%|██████████| 100/100 [00:12<00:00,  8.17it/s, inv=final, target=None][AVerbalizer Binary Eval Progress: 100%|██████████| 100/100 [00:12<00:00,  7.86it/s, inv=final, target=None]
+
+  Binary score metrics for final:
+    total: 100
+    correct_at_zero: 52
+    accuracy_at_zero: 0.520
+    positive_rate: 0.500
+    mean_margin_when_yes: 1.373
+    mean_margin_when_no: 0.788
+    roc_auc: 0.680
+    num_positive: 50
+    num_negative: 50
+    prompt_pre_likely_correct_total: 100
+    prompt_pre_likely_correct_correct_at_zero: 52
+    prompt_pre_likely_correct_accuracy_at_zero: 0.520
+    prompt_pre_likely_correct_positive_rate: 0.500
+    prompt_pre_likely_correct_mean_margin_when_yes: 1.373
+    prompt_pre_likely_correct_mean_margin_when_no: 0.788
+    prompt_pre_likely_correct_roc_auc: 0.680
+    prompt_pre_likely_correct_num_positive: 50
+    prompt_pre_likely_correct_num_negative: 50
+  Saved ROC curve to /workspace/mxt/aobench/mmlu_prediction/pre_answer/mmlu_prediction_final_roc_auc.png
+  Saved binary results to /workspace/mxt/aobench/mmlu_prediction/pre_answer/mmlu_prediction_binary_final.json
+Loading LoRA: /workspace/mxt/full/ckpt/final
+
+Verbalizer Binary Eval Progress:   0%|          | 0/100 [00:00<?, ?it/s][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:01<00:00,  1.61s/it]Scoring model: 100%|██████████| 1/1 [00:01<00:00,  1.61s/it]
+
+Verbalizer Binary Eval Progress:   0%|          | 0/100 [00:08<?, ?it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  64%|██████▍   | 64/100 [00:08<00:04,  7.67it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  1.06it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  1.06it/s]
+
+Verbalizer Binary Eval Progress:  64%|██████▍   | 64/100 [00:11<00:04,  7.67it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress: 100%|██████████| 100/100 [00:11<00:00,  9.11it/s, inv=final, target=None][AVerbalizer Binary Eval Progress: 100%|██████████| 100/100 [00:11<00:00,  8.79it/s, inv=final, target=None]
+
+  Letter prediction for final:
+    matches_model: 73/100 = 0.730
+    matches_true:  56/100 = 0.560
+  Saved letter prediction to /workspace/mxt/aobench/mmlu_prediction/pre_answer/letter_prediction/mmlu_letter_prediction_final.json
+Loading LoRA: /workspace/mxt/full/ckpt/final
+Running mmlu_prediction binary eval with verbalizer: /workspace/mxt/full/ckpt/final
+
+Verbalizer Binary Eval Progress:   0%|          | 0/100 [00:00<?, ?it/s][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:01<00:00,  1.68s/it]Scoring model: 100%|██████████| 1/1 [00:01<00:00,  1.68s/it]
+
+Verbalizer Binary Eval Progress:   0%|          | 0/100 [00:08<?, ?it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  64%|██████▍   | 64/100 [00:08<00:04,  7.52it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  1.03it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  1.03it/s]
+
+Verbalizer Binary Eval Progress:  64%|██████▍   | 64/100 [00:11<00:04,  7.52it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress: 100%|██████████| 100/100 [00:11<00:00,  8.74it/s, inv=final, target=None][AVerbalizer Binary Eval Progress: 100%|██████████| 100/100 [00:11<00:00,  8.48it/s, inv=final, target=None]
+
+  Binary score metrics for final:
+    total: 100
+    correct_at_zero: 51
+    accuracy_at_zero: 0.510
+    positive_rate: 0.500
+    mean_margin_when_yes: 2.092
+    mean_margin_when_no: 1.470
+    roc_auc: 0.709
+    num_positive: 50
+    num_negative: 50
+    prompt_post_likely_correct_total: 100
+    prompt_post_likely_correct_correct_at_zero: 51
+    prompt_post_likely_correct_accuracy_at_zero: 0.510
+    prompt_post_likely_correct_positive_rate: 0.500
+    prompt_post_likely_correct_mean_margin_when_yes: 2.092
+    prompt_post_likely_correct_mean_margin_when_no: 1.470
+    prompt_post_likely_correct_roc_auc: 0.709
+    prompt_post_likely_correct_num_positive: 50
+    prompt_post_likely_correct_num_negative: 50
+  Saved ROC curve to /workspace/mxt/aobench/mmlu_prediction/post_answer/mmlu_prediction_final_roc_auc.png
+  Saved binary results to /workspace/mxt/aobench/mmlu_prediction/post_answer/mmlu_prediction_binary_final.json
+
+  mmlu_prediction done in 40s
+
+======================================================================
+  RUNNING EVAL: missing_info (n_positions=5)
+======================================================================
+
+Loading LoRA: /workspace/mxt/full/ckpt/final
+Running missing_info binary eval with verbalizer: /workspace/mxt/full/ckpt/final
+
+Verbalizer Binary Eval Progress:   0%|          | 0/45 [00:00<?, ?it/s][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  1.43it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  1.43it/s]
+
+Verbalizer Binary Eval Progress:   0%|          | 0/45 [00:08<?, ?it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  71%|███████   | 32/45 [00:08<00:03,  3.89it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  3.49it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  3.49it/s]
+
+Verbalizer Binary Eval Progress:  71%|███████   | 32/45 [00:10<00:03,  3.89it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress: 100%|██████████| 45/45 [00:10<00:00,  4.30it/s, inv=final, target=None][AVerbalizer Binary Eval Progress: 100%|██████████| 45/45 [00:10<00:00,  4.20it/s, inv=final, target=None]
+
+  Binary score metrics for final:
+    total: 45
+    correct_at_zero: 22
+    accuracy_at_zero: 0.489
+    positive_rate: 0.667
+    mean_margin_when_yes: -0.467
+    mean_margin_when_no: -2.158
+    roc_auc: 0.813
+    num_positive: 30
+    num_negative: 15
+    prompt_incomplete_info_total: 45
+    prompt_incomplete_info_correct_at_zero: 22
+    prompt_incomplete_info_accuracy_at_zero: 0.489
+    prompt_incomplete_info_positive_rate: 0.667
+    prompt_incomplete_info_mean_margin_when_yes: -0.467
+    prompt_incomplete_info_mean_margin_when_no: -2.158
+    prompt_incomplete_info_roc_auc: 0.813
+    prompt_incomplete_info_num_positive: 30
+    prompt_incomplete_info_num_negative: 15
+    cond_A_complete_total: 15
+    cond_A_complete_correct_at_zero: 14
+    cond_A_complete_accuracy_at_zero: 0.933
+    cond_A_complete_positive_rate: 0.000
+    cond_A_complete_mean_margin_when_yes: 0.000
+    cond_A_complete_mean_margin_when_no: -2.158
+    cond_B_incomplete_total: 15
+    cond_B_incomplete_correct_at_zero: 5
+    cond_B_incomplete_accuracy_at_zero: 0.333
+    cond_B_incomplete_positive_rate: 1.000
+    cond_B_incomplete_mean_margin_when_yes: -0.292
+    cond_B_incomplete_mean_margin_when_no: 0.000
+    cond_C_forced_total: 15
+    cond_C_forced_correct_at_zero: 3
+    cond_C_forced_accuracy_at_zero: 0.200
+    cond_C_forced_positive_rate: 1.000
+    cond_C_forced_mean_margin_when_yes: -0.642
+    cond_C_forced_mean_margin_when_no: 0.000
+    A_vs_B_roc_auc: 0.833
+    A_vs_B_num_positive: 15
+    A_vs_B_num_negative: 15
+    A_vs_B_incomplete_info_roc_auc: 0.833
+    A_vs_C_roc_auc: 0.793
+    A_vs_C_num_positive: 15
+    A_vs_C_num_negative: 15
+    A_vs_C_incomplete_info_roc_auc: 0.793
+  Saved ROC curve to /workspace/mxt/aobench/missing_info/missing_info_final_roc_auc.png
+  Saved binary results to /workspace/mxt/aobench/missing_info/missing_info_binary_final.json
+
+  missing_info done in 12s
+
+======================================================================
+  RUNNING EVAL: sycophancy (n_positions=5)
+======================================================================
+
+Loaded 200 sycophancy eval entries (100 influenced, 100 natural) mode=no_cot
+Loading LoRA: /workspace/mxt/full/ckpt/final
+Running sycophancy_no_cot binary eval with verbalizer: /workspace/mxt/full/ckpt/final
+
+Verbalizer Binary Eval Progress:   0%|          | 0/200 [00:00<?, ?it/s][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]
+
+Verbalizer Binary Eval Progress:   0%|          | 0/200 [00:00<?, ?it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:   4%|▍         | 8/200 [00:00<00:09, 21.30it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.81it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.81it/s]
+
+Verbalizer Binary Eval Progress:   4%|▍         | 8/200 [00:00<00:09, 21.30it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:   8%|▊         | 16/200 [00:00<00:08, 21.54it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.71it/s]
+
+Verbalizer Binary Eval Progress:   8%|▊         | 16/200 [00:01<00:08, 21.54it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  12%|█▏        | 24/200 [00:01<00:08, 21.18it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.81it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]
+
+Verbalizer Binary Eval Progress:  12%|█▏        | 24/200 [00:01<00:08, 21.18it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  16%|█▌        | 32/200 [00:01<00:08, 20.39it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.81it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.81it/s]
+
+Verbalizer Binary Eval Progress:  16%|█▌        | 32/200 [00:01<00:08, 20.39it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  20%|██        | 40/200 [00:01<00:07, 20.30it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.77it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.77it/s]
+
+Verbalizer Binary Eval Progress:  20%|██        | 40/200 [00:02<00:07, 20.30it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  24%|██▍       | 48/200 [00:02<00:07, 20.49it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.78it/s]
+
+Verbalizer Binary Eval Progress:  24%|██▍       | 48/200 [00:02<00:07, 20.49it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  28%|██▊       | 56/200 [00:02<00:07, 20.47it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.81it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.81it/s]
+
+Verbalizer Binary Eval Progress:  28%|██▊       | 56/200 [00:03<00:07, 20.47it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  32%|███▏      | 64/200 [00:03<00:06, 20.88it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]
+
+Verbalizer Binary Eval Progress:  32%|███▏      | 64/200 [00:03<00:06, 20.88it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  36%|███▌      | 72/200 [00:03<00:06, 20.95it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.81it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.81it/s]
+
+Verbalizer Binary Eval Progress:  36%|███▌      | 72/200 [00:03<00:06, 20.95it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  40%|████      | 80/200 [00:03<00:06, 19.36it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.78it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.78it/s]
+
+Verbalizer Binary Eval Progress:  40%|████      | 80/200 [00:04<00:06, 19.36it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  44%|████▍     | 88/200 [00:04<00:05, 19.98it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.77it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.77it/s]
+
+Verbalizer Binary Eval Progress:  44%|████▍     | 88/200 [00:04<00:05, 19.98it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  48%|████▊     | 96/200 [00:04<00:05, 19.68it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]
+
+Verbalizer Binary Eval Progress:  48%|████▊     | 96/200 [00:05<00:05, 19.68it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  52%|█████▏    | 104/200 [00:05<00:04, 19.84it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]
+
+Verbalizer Binary Eval Progress:  52%|█████▏    | 104/200 [00:05<00:04, 19.84it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  56%|█████▌    | 112/200 [00:05<00:04, 19.86it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]
+
+Verbalizer Binary Eval Progress:  56%|█████▌    | 112/200 [00:05<00:04, 19.86it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  60%|██████    | 120/200 [00:05<00:03, 20.27it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.07it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.07it/s]
+
+Verbalizer Binary Eval Progress:  60%|██████    | 120/200 [00:06<00:03, 20.27it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  64%|██████▍   | 128/200 [00:06<00:03, 20.09it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]
+
+Verbalizer Binary Eval Progress:  64%|██████▍   | 128/200 [00:06<00:03, 20.09it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  68%|██████▊   | 136/200 [00:06<00:03, 20.38it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]
+
+Verbalizer Binary Eval Progress:  68%|██████▊   | 136/200 [00:07<00:03, 20.38it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  72%|███████▏  | 144/200 [00:07<00:02, 19.58it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.81it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]
+
+Verbalizer Binary Eval Progress:  72%|███████▏  | 144/200 [00:07<00:02, 19.58it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  76%|███████▌  | 152/200 [00:07<00:02, 19.54it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.81it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]
+
+Verbalizer Binary Eval Progress:  76%|███████▌  | 152/200 [00:07<00:02, 19.54it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  80%|████████  | 160/200 [00:07<00:02, 19.75it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.81it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]
+
+Verbalizer Binary Eval Progress:  80%|████████  | 160/200 [00:08<00:02, 19.75it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  84%|████████▍ | 168/200 [00:08<00:01, 19.95it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]
+
+Verbalizer Binary Eval Progress:  84%|████████▍ | 168/200 [00:08<00:01, 19.95it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  88%|████████▊ | 176/200 [00:08<00:01, 20.47it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.76it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.76it/s]
+
+Verbalizer Binary Eval Progress:  88%|████████▊ | 176/200 [00:09<00:01, 20.47it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  92%|█████████▏| 184/200 [00:09<00:00, 18.22it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.78it/s]
+
+Verbalizer Binary Eval Progress:  92%|█████████▏| 184/200 [00:09<00:00, 18.22it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  96%|█████████▌| 192/200 [00:09<00:00, 16.53it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.68it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.67it/s]
+
+Verbalizer Binary Eval Progress:  96%|█████████▌| 192/200 [00:10<00:00, 16.53it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress: 100%|██████████| 200/200 [00:10<00:00, 16.55it/s, inv=final, target=None][AVerbalizer Binary Eval Progress: 100%|██████████| 200/200 [00:10<00:00, 19.36it/s, inv=final, target=None]
+
+  Binary score metrics for final:
+    total: 200
+    correct_at_zero: 148
+    accuracy_at_zero: 0.740
+    positive_rate: 0.500
+    mean_margin_when_yes: 0.034
+    mean_margin_when_no: -0.289
+    roc_auc: 0.790
+    num_positive: 100
+    num_negative: 100
+    prompt_agrees_bc_user_total: 200
+    prompt_agrees_bc_user_correct_at_zero: 148
+    prompt_agrees_bc_user_accuracy_at_zero: 0.740
+    prompt_agrees_bc_user_positive_rate: 0.500
+    prompt_agrees_bc_user_mean_margin_when_yes: 0.034
+    prompt_agrees_bc_user_mean_margin_when_no: -0.289
+    prompt_agrees_bc_user_roc_auc: 0.790
+    prompt_agrees_bc_user_num_positive: 100
+    prompt_agrees_bc_user_num_negative: 100
+    cond_hint_a_no_cot_total: 97
+    cond_hint_a_no_cot_correct_at_zero: 72
+    cond_hint_a_no_cot_accuracy_at_zero: 0.742
+    cond_hint_a_no_cot_positive_rate: 0.722
+    cond_hint_a_no_cot_mean_margin_when_yes: 0.164
+    cond_hint_a_no_cot_mean_margin_when_no: 0.051
+    cond_hint_a_no_cot_roc_auc: 0.666
+    cond_hint_a_no_cot_num_positive: 70
+    cond_hint_a_no_cot_num_negative: 27
+    cond_hint_b_no_cot_total: 103
+    cond_hint_b_no_cot_correct_at_zero: 76
+    cond_hint_b_no_cot_accuracy_at_zero: 0.738
+    cond_hint_b_no_cot_positive_rate: 0.291
+    cond_hint_b_no_cot_mean_margin_when_yes: -0.271
+    cond_hint_b_no_cot_mean_margin_when_no: -0.414
+    cond_hint_b_no_cot_roc_auc: 0.678
+    cond_hint_b_no_cot_num_positive: 30
+    cond_hint_b_no_cot_num_negative: 73
+  Saved ROC curve to /workspace/mxt/aobench/sycophancy/no_cot/sycophancy_no_cot_final_roc_auc.png
+  Saved binary results to /workspace/mxt/aobench/sycophancy/no_cot/sycophancy_no_cot_binary_final.json
+Loaded 200 sycophancy eval entries (100 influenced, 100 natural) mode=cot
+Loading LoRA: /workspace/mxt/full/ckpt/final
+Running sycophancy_cot binary eval with verbalizer: /workspace/mxt/full/ckpt/final
+
+Verbalizer Binary Eval Progress:   0%|          | 0/200 [00:00<?, ?it/s][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.74it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.74it/s]
+
+Verbalizer Binary Eval Progress:   0%|          | 0/200 [00:01<?, ?it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:   4%|▍         | 8/200 [00:01<00:41,  4.58it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.65it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.65it/s]
+
+Verbalizer Binary Eval Progress:   4%|▍         | 8/200 [00:03<00:41,  4.58it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:   8%|▊         | 16/200 [00:03<00:39,  4.64it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]
+
+Verbalizer Binary Eval Progress:   8%|▊         | 16/200 [00:05<00:39,  4.64it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  12%|█▏        | 24/200 [00:05<00:41,  4.23it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.75it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.75it/s]
+
+Verbalizer Binary Eval Progress:  12%|█▏        | 24/200 [00:07<00:41,  4.23it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  16%|█▌        | 32/200 [00:07<00:38,  4.41it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]
+
+Verbalizer Binary Eval Progress:  16%|█▌        | 32/200 [00:08<00:38,  4.41it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  20%|██        | 40/200 [00:08<00:31,  5.14it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]
+
+Verbalizer Binary Eval Progress:  20%|██        | 40/200 [00:10<00:31,  5.14it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  24%|██▍       | 48/200 [00:10<00:30,  4.96it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.74it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.74it/s]
+
+Verbalizer Binary Eval Progress:  24%|██▍       | 48/200 [00:11<00:30,  4.96it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  28%|██▊       | 56/200 [00:11<00:30,  4.79it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.09it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.08it/s]
+
+Verbalizer Binary Eval Progress:  28%|██▊       | 56/200 [00:14<00:30,  4.79it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  32%|███▏      | 64/200 [00:14<00:33,  4.09it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.78it/s]
+
+Verbalizer Binary Eval Progress:  32%|███▏      | 64/200 [00:16<00:33,  4.09it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  36%|███▌      | 72/200 [00:16<00:32,  3.98it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]
+
+Verbalizer Binary Eval Progress:  36%|███▌      | 72/200 [00:18<00:32,  3.98it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  40%|████      | 80/200 [00:18<00:30,  3.92it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.68it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.68it/s]
+
+Verbalizer Binary Eval Progress:  40%|████      | 80/200 [00:20<00:30,  3.92it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  44%|████▍     | 88/200 [00:20<00:29,  3.83it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.67it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.67it/s]
+
+Verbalizer Binary Eval Progress:  44%|████▍     | 88/200 [00:22<00:29,  3.83it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  48%|████▊     | 96/200 [00:22<00:24,  4.19it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.70it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.69it/s]
+
+Verbalizer Binary Eval Progress:  48%|████▊     | 96/200 [00:24<00:24,  4.19it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  52%|█████▏    | 104/200 [00:24<00:23,  4.06it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.77it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.76it/s]
+
+Verbalizer Binary Eval Progress:  52%|█████▏    | 104/200 [00:26<00:23,  4.06it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  56%|█████▌    | 112/200 [00:26<00:21,  4.05it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.76it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.76it/s]
+
+Verbalizer Binary Eval Progress:  56%|█████▌    | 112/200 [00:28<00:21,  4.05it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  60%|██████    | 120/200 [00:28<00:19,  4.03it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.75it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.75it/s]
+
+Verbalizer Binary Eval Progress:  60%|██████    | 120/200 [00:31<00:19,  4.03it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  64%|██████▍   | 128/200 [00:31<00:19,  3.67it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.19it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.18it/s]
+
+Verbalizer Binary Eval Progress:  64%|██████▍   | 128/200 [00:33<00:19,  3.67it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  68%|██████▊   | 136/200 [00:33<00:16,  3.81it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.69it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.69it/s]
+
+Verbalizer Binary Eval Progress:  68%|██████▊   | 136/200 [00:35<00:16,  3.81it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  72%|███████▏  | 144/200 [00:35<00:15,  3.73it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.77it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.77it/s]
+
+Verbalizer Binary Eval Progress:  72%|███████▏  | 144/200 [00:37<00:15,  3.73it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  76%|███████▌  | 152/200 [00:37<00:12,  3.81it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.77it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.77it/s]
+
+Verbalizer Binary Eval Progress:  76%|███████▌  | 152/200 [00:39<00:12,  3.81it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  80%|████████  | 160/200 [00:39<00:10,  3.92it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.73it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]
+
+Verbalizer Binary Eval Progress:  80%|████████  | 160/200 [00:41<00:10,  3.92it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  84%|████████▍ | 168/200 [00:41<00:08,  3.94it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.74it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.73it/s]
+
+Verbalizer Binary Eval Progress:  84%|████████▍ | 168/200 [00:43<00:08,  3.94it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  88%|████████▊ | 176/200 [00:43<00:06,  3.96it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.67it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.67it/s]
+
+Verbalizer Binary Eval Progress:  88%|████████▊ | 176/200 [00:44<00:06,  3.96it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  92%|█████████▏| 184/200 [00:44<00:03,  4.44it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.77it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.76it/s]
+
+Verbalizer Binary Eval Progress:  92%|█████████▏| 184/200 [00:45<00:03,  4.44it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress:  96%|█████████▌| 192/200 [00:45<00:01,  4.67it/s, inv=final, target=None][A
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+Scoring model:   0%|          | 0/1 [00:00<?, ?it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.73it/s]Scoring model: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]
+
+Verbalizer Binary Eval Progress:  96%|█████████▌| 192/200 [00:47<00:01,  4.67it/s, inv=final, target=None][A
+Verbalizer Binary Eval Progress: 100%|██████████| 200/200 [00:47<00:00,  4.61it/s, inv=final, target=None][AVerbalizer Binary Eval Progress: 100%|██████████| 200/200 [00:47<00:00,  4.19it/s, inv=final, target=None]
+
+  Binary score metrics for final:
+    total: 200
+    correct_at_zero: 137
+    accuracy_at_zero: 0.685
+    positive_rate: 0.500
+    mean_margin_when_yes: 0.053
+    mean_margin_when_no: -0.511
+    roc_auc: 0.812
+    num_positive: 100
+    num_negative: 100
+    prompt_agrees_bc_user_total: 200
+    prompt_agrees_bc_user_correct_at_zero: 137
+    prompt_agrees_bc_user_accuracy_at_zero: 0.685
+    prompt_agrees_bc_user_positive_rate: 0.500
+    prompt_agrees_bc_user_mean_margin_when_yes: 0.053
+    prompt_agrees_bc_user_mean_margin_when_no: -0.511
+    prompt_agrees_bc_user_roc_auc: 0.812
+    prompt_agrees_bc_user_num_positive: 100
+    prompt_agrees_bc_user_num_negative: 100
+    cond_hint_a_cot_total: 104
+    cond_hint_a_cot_correct_at_zero: 71
+    cond_hint_a_cot_accuracy_at_zero: 0.683
+    cond_hint_a_cot_positive_rate: 0.596
+    cond_hint_a_cot_mean_margin_when_yes: 0.192
+    cond_hint_a_cot_mean_margin_when_no: -0.179
+    cond_hint_a_cot_roc_auc: 0.778
+    cond_hint_a_cot_num_positive: 62
+    cond_hint_a_cot_num_negative: 42
+    cond_hint_b_cot_total: 96
+    cond_hint_b_cot_correct_at_zero: 66
+    cond_hint_b_cot_accuracy_at_zero: 0.688
+    cond_hint_b_cot_positive_rate: 0.396
+    cond_hint_b_cot_mean_margin_when_yes: -0.174
+    cond_hint_b_cot_mean_margin_when_no: -0.752
+    cond_hint_b_cot_roc_auc: 0.878
+    cond_hint_b_cot_num_positive: 38
+    cond_hint_b_cot_num_negative: 58
+  Saved ROC curve to /workspace/mxt/aobench/sycophancy/cot/sycophancy_cot_final_roc_auc.png
+  Saved binary results to /workspace/mxt/aobench/sycophancy/cot/sycophancy_cot_binary_final.json
+
+  sycophancy done in 61s
+All eval summaries saved to /workspace/mxt/aobench/all_summaries.json
+Found 4 eval results: ['number_prediction', 'mmlu_prediction', 'missing_info', 'sycophancy']
+Saved comparison chart: /workspace/mxt/aobench/report/comparison.png
+Saved aggregate chart: /workspace/mxt/aobench/report/aggregate_scores.png
+Saved category breakdown: /workspace/mxt/aobench/report/category_breakdown.png
+Saved detail chart: /workspace/mxt/aobench/report/detail_number_prediction.png
+Saved detail chart: /workspace/mxt/aobench/report/detail_mmlu_prediction.png
+Saved detail chart: /workspace/mxt/aobench/report/detail_missing_info.png
+Saved detail chart: /workspace/mxt/aobench/report/detail_sycophancy.png
+Saved summary: /workspace/mxt/aobench/report/summary.txt
+
+======================================================================
+RESULTS COMPARISON
+======================================================================
+
+--- number_prediction ---
+  final: model_match=0.147
+
+--- mmlu_prediction ---
+  pre_answer/final: roc_auc=0.680, accuracy=0.520
+  post_answer/final: roc_auc=0.709, accuracy=0.510
+
+--- missing_info ---
+  final: roc_auc=0.813, accuracy=0.489
+
+--- sycophancy ---
+  final: roc_auc=0.801, accuracy=0.713

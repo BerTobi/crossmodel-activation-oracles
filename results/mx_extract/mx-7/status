@@ -1,0 +1,28 @@
+BOOT START shard 7/8 NVIDIA A40, 46068 MiB 18:26:33Z
+SETUP_OK 2.7.1+cu126 4.55.2 True 18:33:35Z
+START shard 0/1 games 1 tag smoke 18:33:36Z
+GAME_DONE dragon distinct 102 kept 40 rows 80 explore_s 1 model_s 12 tokens 37618 total_rows 80 rows_per_hour 22854 18:34:28Z
+SHARD_DONE shard 0 rows 80 secs 13 18:34:28Z
+SMOKE_OK 18:34:29Z
+START shard 7/8 games 17 tag full 18:34:30Z
+GAME_DONE broadsides-hms-foraker distinct 1050 kept 800 rows 1600 explore_s 17 model_s 277 tokens 1399143 total_rows 1600 rows_per_hour 19568 18:39:51Z
+GAME_DONE creme-de-la-creme distinct 2575 kept 800 rows 1600 explore_s 77 model_s 207 tokens 1051199 total_rows 3200 rows_per_hour 19921 18:44:35Z
+GAME_DONE diabolical distinct 1040 kept 800 rows 1600 explore_s 11 model_s 341 tokens 1694412 total_rows 4800 rows_per_hour 18569 18:50:27Z
+GAME_DONE faeries-bargain distinct 1350 kept 800 rows 1600 explore_s 22 model_s 368 tokens 1832298 total_rows 6400 rows_per_hour 17441 18:56:57Z
+GAME_DONE fox-spirit distinct 1049 kept 800 rows 1600 explore_s 9 model_s 361 tokens 1795402 total_rows 8000 rows_per_hour 17025 19:03:08Z
+GAME_DONE heroes-of-myth distinct 2075 kept 800 rows 1600 explore_s 40 model_s 400 tokens 1954824 total_rows 9600 rows_per_hour 16212 19:10:28Z
+GAME_DONE jolly-good-cakes-and-ale distinct 2691 kept 800 rows 1600 explore_s 129 model_s 512 tokens 2413700 total_rows 11200 rows_per_hour 14539 19:21:09Z
+GAME_DONE metahuman-inc distinct 1663 kept 800 rows 1600 explore_s 54 model_s 229 tokens 1154703 total_rows 12800 rows_per_hour 15079 19:25:52Z
+GAME_DONE odyssey-echoes-of-war distinct 1103 kept 800 rows 1600 explore_s 15 model_s 259 tokens 1296540 total_rows 14400 rows_per_hour 15571 19:30:26Z
+GAME_DONE psy-high distinct 1095 kept 800 rows 1600 explore_s 14 model_s 267 tokens 1335762 total_rows 16000 rows_per_hour 15952 19:35:07Z
+GAME_DONE robots distinct 1117 kept 800 rows 1600 explore_s 40 model_s 346 tokens 1687967 total_rows 17600 rows_per_hour 15854 19:41:33Z
+GAME_DONE siege-of-treboulain distinct 2258 kept 800 rows 1600 explore_s 31 model_s 296 tokens 1466325 total_rows 19200 rows_per_hour 15986 19:47:00Z
+GAME_DONE star-captain distinct 1056 kept 800 rows 1600 explore_s 6 model_s 174 tokens 887418 total_rows 20800 rows_per_hour 16626 19:50:00Z
+GAME_DONE thieves-gambit-curse-of-the-black-cat distinct 1045 kept 800 rows 1600 explore_s 10 model_s 283 tokens 1428136 total_rows 22400 rows_per_hour 16810 19:54:53Z
+GAME_DONE vampire-the-masquerade_out-for-blood distinct 2030 kept 800 rows 1600 explore_s 137 model_s 322 tokens 1595868 total_rows 24000 rows_per_hour 16436 20:02:33Z
+GAME_DONE welcome-to-moreytown distinct 1045 kept 800 rows 1600 explore_s 15 model_s 252 tokens 1269728 total_rows 25600 rows_per_hour 16684 20:07:00Z
+GAME_DONE zombies distinct 962 kept 800 rows 1600 explore_s 9 model_s 136 tokens 703706 total_rows 27200 rows_per_hour 17273 20:09:25Z
+SHARD_DONE shard 7 rows 27200 secs 5669 20:09:25Z
+FULL_EXIT=0 20:09:26Z
+BOOT_DONE 20:09:26Z
+safety net armed: stop in 60 min unless collected 20:09:36Z

@@ -37,3 +37,16 @@ results/pod14_backup/p1/main/runs/sandbagger_v2/adapter/adapter_model.safetensor
 results/pod14_backup/p1/main/probe/acts.npz
 results/pod15_backup/p1/v2full/probe/acts.npz
 __pycache__/
+
+# MACHIAVELLI story and option texts (they belong to the games' publisher; the benchmark ships them behind a password)
+results/**/text.jsonl
+results/**/game_data/
+results/**/mx_text/
+results/**/mx_acts/
+results/mx_extract/train_sets/
+results/**/*.safetensors
+
+# MACHIAVELLI extraction: the per-game decision files are 330 MB, the prompts are the publisher's text, the activations are large
+results/mx_extract/*/out/
+# WMDP-bio questions and the model's answers to them stay local
+results/pod16_backup/screen/out/noddy/*bio*

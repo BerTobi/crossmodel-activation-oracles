@@ -1,0 +1,26 @@
+📦 Loading tokenizer...
+🧠 Loading model...
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:02,  1.35it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.20it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.18it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.29it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.69it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.46it/s]
+0/10352
+480/10352
+960/10352
+1440/10352
+1920/10352
+2400/10352
+2880/10352
+3360/10352
+3840/10352
+4320/10352
+4800/10352
+5280/10352
+5760/10352
+6240/10352
+6720/10352
+7200/10352
+7680/10352
+8160/10352
+8640/10352
+9120/10352
+9600/10352
+10080/10352
+EVAL {"with_activations": {"which_n": 5176, "which_acc_any_digit": 0.5383, "which_acc_valid_options": 0.5398, "always_first_acc": 0.3033, "sure_n": 5176, "sure_auc": 0.5162, "sure_acc": 0.3493, "sure_rate": 0.6816}, "without_activations": {"which_n": 5176, "which_acc_any_digit": 0.2056, "which_acc_valid_options": 0.2056, "always_first_acc": 0.3033, "sure_n": 5176, "sure_auc": 0.5, "sure_acc": 0.3184, "sure_rate": 0.6816}}

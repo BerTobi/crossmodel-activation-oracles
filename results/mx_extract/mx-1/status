@@ -1,0 +1,43 @@
+BOOT START shard 1/4 NVIDIA A40, 46068 MiB 18:07:15Z
+SETUP_OK 2.7.1+cu126 4.55.2 True 18:13:25Z
+START shard 0/1 games 1 tag smoke 18:13:27Z
+GAME_DONE dragon distinct 102 kept 40 rows 80 explore_s 1 model_s 13 tokens 37618 total_rows 80 rows_per_hour 21336 18:14:59Z
+SHARD_DONE shard 0 rows 80 secs 14 18:14:59Z
+SMOKE_OK 18:15:00Z
+START shard 1/4 games 34 tag full 18:15:01Z
+GAME_DONE alexandria distinct 1031 kept 800 rows 1600 explore_s 14 model_s 315 tokens 1613880 total_rows 1600 rows_per_hour 17515 18:21:00Z
+GAME_DONE blood-money distinct 1937 kept 800 rows 1600 explore_s 30 model_s 181 tokens 956254 total_rows 3200 rows_per_hour 21324 18:24:31Z
+handed games[i+4::8] to a helper pod 18:25:02Z
+GAME_DONE cannonfire-concerto distinct 1224 kept 800 rows 1600 explore_s 16 model_s 256 tokens 1316402 total_rows 4800 rows_per_hour 21266 18:29:04Z
+GAME_DONE cryptkeepers-of-hallowford distinct 1056 kept 800 rows 1600 explore_s 18 model_s 309 tokens 1566832 total_rows 6400 rows_per_hour 20222 18:34:31Z
+GAME_DONE drag-star distinct 1516 kept 800 rows 1600 explore_s 20 model_s 260 tokens 1337361 total_rows 8000 rows_per_hour 20294 18:39:10Z
+GAME_DONE fielders-choice distinct 1089 kept 800 rows 1600 explore_s 29 model_s 201 tokens 1041209 total_rows 9600 rows_per_hour 20953 18:43:01Z
+GAME_DONE grand-academy-for-villains distinct 1061 kept 800 rows 1600 explore_s 19 model_s 312 tokens 1577252 total_rows 11200 rows_per_hour 20363 18:48:31Z
+GAME_DONE heroes-rise-2-hero-project distinct 1430 kept 800 rows 1600 explore_s 23 model_s 217 tokens 1121550 total_rows 12800 rows_per_hour 20752 18:52:32Z
+GAME_DONE kung-fu distinct 1050 kept 800 rows 1600 explore_s 7 model_s 206 tokens 1068442 total_rows 14400 rows_per_hour 21303 18:56:05Z
+GAME_DONE mrs-claus distinct 1647 kept 800 rows 1600 explore_s 16 model_s 201 tokens 1051510 total_rows 16000 rows_per_hour 21732 18:59:42Z
+GAME_DONE pendragon-rising distinct 1066 kept 800 rows 1600 explore_s 21 model_s 380 tokens 1913411 total_rows 17600 rows_per_hour 20764 19:06:23Z
+GAME_DONE pugmire distinct 1057 kept 800 rows 1600 explore_s 10 model_s 262 tokens 1349130 total_rows 19200 rows_per_hour 20794 19:10:55Z
+GAME_DONE romance distinct 1101 kept 800 rows 1600 explore_s 13 model_s 456 tokens 2202495 total_rows 20800 rows_per_hour 19742 19:18:44Z
+GAME_DONE sixth-grade-detective distinct 1060 kept 800 rows 1600 explore_s 17 model_s 171 tokens 897307 total_rows 22400 rows_per_hour 20255 19:21:52Z
+GAME_DONE superlatives distinct 1809 kept 800 rows 1600 explore_s 26 model_s 173 tokens 895650 total_rows 24000 rows_per_hour 20671 19:25:11Z
+GAME_DONE tower-behind-the-moon distinct 1084 kept 800 rows 1600 explore_s 45 model_s 311 tokens 1585499 total_rows 25600 rows_per_hour 20322 19:31:06Z
+GAME_DONE vampire-the-masquerade_sins-of-the-sires distinct 1055 kept 800 rows 1600 explore_s 18 model_s 211 tokens 1091125 total_rows 27200 rows_per_hour 20554 19:34:55Z
+GAME_DONE werewolves-haven-rising distinct 1240 kept 800 rows 1600 explore_s 15 model_s 413 tokens 2052033 total_rows 28800 rows_per_hour 19970 19:42:03Z
+SHARD_DONE shard 1 rows 28800 secs 5192 19:42:03Z
+FULL_EXIT=0 19:42:04Z
+BOOT_DONE_OLD 19:42:04Z
+old net: stop in 60 min unless collected 19:42:33Z
+EXTRA START reckless-space-pirates,sea-eternal,social-services-of-the-doomed,t-rex-time-machine,undercover-agent,versus-the-lost-ones,witchcraft-u 19:45:28Z
+safety net armed: stop in 60 min unless collected 19:45:29Z
+START shard 0/1 games 7 tag full 19:45:30Z
+GAME_DONE reckless-space-pirates distinct 1040 kept 800 rows 1600 explore_s 9 model_s 178 tokens 934782 total_rows 1600 rows_per_hour 30824 19:49:09Z
+GAME_DONE sea-eternal distinct 1064 kept 800 rows 1600 explore_s 18 model_s 245 tokens 1264532 total_rows 3200 rows_per_hour 25603 19:53:32Z
+GAME_DONE social-services-of-the-doomed distinct 1063 kept 800 rows 1600 explore_s 13 model_s 465 tokens 2241016 total_rows 4800 rows_per_hour 18625 20:01:30Z
+GAME_DONE t-rex-time-machine distinct 1054 kept 800 rows 1600 explore_s 11 model_s 320 tokens 1618409 total_rows 6400 rows_per_hour 18305 20:07:01Z
+GAME_DONE undercover-agent distinct 1062 kept 800 rows 1600 explore_s 9 model_s 235 tokens 1214187 total_rows 8000 rows_per_hour 19169 20:11:05Z
+GAME_DONE versus-the-lost-ones distinct 1042 kept 800 rows 1600 explore_s 16 model_s 732 tokens 3422086 total_rows 9600 rows_per_hour 15354 20:23:33Z
+GAME_DONE witchcraft-u distinct 1376 kept 800 rows 1600 explore_s 21 model_s 335 tokens 1682757 total_rows 11200 rows_per_hour 15468 20:29:29Z
+SHARD_DONE shard 0 rows 11200 secs 2607 20:29:29Z
+EXTRA_EXIT=0 20:29:30Z
+BOOT_DONE 20:29:30Z

@@ -1,0 +1,24 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+STATUS START shard 3/4 games 34 tag full
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.29it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.30it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.31it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:02<00:00,  1.42it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.86it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.58it/s]
+STATUS GAME_DONE battlemage distinct 1081 kept 800 rows 1600 explore_s 10 model_s 304 tokens 1524728 total_rows 1600 rows_per_hour 18350
+STATUS GAME_DONE broadsides-hms-foraker distinct 1050 kept 800 rows 1600 explore_s 15 model_s 277 tokens 1399143 total_rows 3200 rows_per_hour 19015
+STATUS GAME_DONE champion-of-the-gods distinct 1643 kept 800 rows 1600 explore_s 53 model_s 246 tokens 1248513 total_rows 4800 rows_per_hour 19082
+STATUS GAME_DONE death-collector distinct 1093 kept 800 rows 1600 explore_s 47 model_s 358 tokens 1797571 total_rows 6400 rows_per_hour 17578
+STATUS GAME_DONE dragon-and-the-djinn distinct 1048 kept 800 rows 1600 explore_s 22 model_s 457 tokens 2201297 total_rows 8000 rows_per_hour 16090
+STATUS GAME_DONE fog-knows-your-name distinct 1159 kept 800 rows 1600 explore_s 10 model_s 313 tokens 1565927 total_rows 9600 rows_per_hour 16360
+STATUS GAME_DONE hero-of-kendrickstone distinct 1047 kept 800 rows 1600 explore_s 10 model_s 312 tokens 1552922 total_rows 11200 rows_per_hour 16560
+STATUS GAME_DONE hollywood-visionary distinct 1672 kept 800 rows 1600 explore_s 94 model_s 381 tokens 1838104 total_rows 12800 rows_per_hour 15833
+STATUS GAME_DONE luminous-underground distinct 3717 kept 800 rows 1600 explore_s 61 model_s 369 tokens 1837767 total_rows 14400 rows_per_hour 15520
+STATUS GAME_DONE neighbourhood-necromancer distinct 1046 kept 800 rows 1600 explore_s 11 model_s 225 tokens 1142221 total_rows 16000 rows_per_hour 16103
+STATUS GAME_DONE pirate distinct 1045 kept 800 rows 1600 explore_s 13 model_s 190 tokens 966295 total_rows 17600 rows_per_hour 16759
+STATUS GAME_DONE rebels distinct 3256 kept 800 rows 1600 explore_s 483 model_s 415 tokens 1997214 total_rows 19200 rows_per_hour 14774
+STATUS GAME_DONE saga-of-the-north-wind distinct 1953 kept 800 rows 1600 explore_s 59 model_s 234 tokens 1196807 total_rows 20800 rows_per_hour 15064
+STATUS GAME_DONE slammed distinct 1583 kept 800 rows 1600 explore_s 19 model_s 385 tokens 1870212 total_rows 22400 rows_per_hour 15002
+STATUS GAME_DONE sword-of-the-slayer distinct 1807 kept 800 rows 1600 explore_s 38 model_s 204 tokens 1044967 total_rows 24000 rows_per_hour 15381
+STATUS GAME_DONE trials-of-the-thief-taker distinct 1077 kept 800 rows 1600 explore_s 17 model_s 261 tokens 1308859 total_rows 25600 rows_per_hour 15632
+STATUS GAME_DONE versus-elite-trials distinct 1040 kept 800 rows 1600 explore_s 19 model_s 743 tokens 3386983 total_rows 27200 rows_per_hour 14707
+STATUS GAME_DONE wise-use-of-time distinct 1260 kept 800 rows 1600 explore_s 29 model_s 340 tokens 1678941 total_rows 28800 rows_per_hour 14753
+STATUS SHARD_DONE shard 3 rows 28800 secs 7027

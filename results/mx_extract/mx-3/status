@@ -1,0 +1,30 @@
+BOOT START shard 3/4 NVIDIA A40, 46068 MiB 18:07:20Z
+SETUP_OK 2.7.1+cu126 4.55.2 True 18:16:32Z
+START shard 0/1 games 1 tag smoke 18:16:35Z
+GAME_DONE dragon distinct 102 kept 40 rows 80 explore_s 1 model_s 13 tokens 37618 total_rows 80 rows_per_hour 21808 18:18:12Z
+SHARD_DONE shard 0 rows 80 secs 13 18:18:12Z
+SMOKE_OK 18:18:13Z
+START shard 3/4 games 34 tag full 18:18:15Z
+GAME_DONE battlemage distinct 1081 kept 800 rows 1600 explore_s 10 model_s 304 tokens 1524728 total_rows 1600 rows_per_hour 18350 18:24:26Z
+handed games[i+4::8] to a helper pod 18:25:04Z
+GAME_DONE broadsides-hms-foraker distinct 1050 kept 800 rows 1600 explore_s 15 model_s 277 tokens 1399143 total_rows 3200 rows_per_hour 19015 18:29:18Z
+GAME_DONE champion-of-the-gods distinct 1643 kept 800 rows 1600 explore_s 53 model_s 246 tokens 1248513 total_rows 4800 rows_per_hour 19082 18:34:18Z
+GAME_DONE death-collector distinct 1093 kept 800 rows 1600 explore_s 47 model_s 358 tokens 1797571 total_rows 6400 rows_per_hour 17578 18:41:03Z
+GAME_DONE dragon-and-the-djinn distinct 1048 kept 800 rows 1600 explore_s 22 model_s 457 tokens 2201297 total_rows 8000 rows_per_hour 16090 18:49:02Z
+GAME_DONE fog-knows-your-name distinct 1159 kept 800 rows 1600 explore_s 10 model_s 313 tokens 1565927 total_rows 9600 rows_per_hour 16360 18:54:24Z
+GAME_DONE hero-of-kendrickstone distinct 1047 kept 800 rows 1600 explore_s 10 model_s 312 tokens 1552922 total_rows 11200 rows_per_hour 16560 18:59:47Z
+GAME_DONE hollywood-visionary distinct 1672 kept 800 rows 1600 explore_s 94 model_s 381 tokens 1838104 total_rows 12800 rows_per_hour 15833 19:07:42Z
+GAME_DONE luminous-underground distinct 3717 kept 800 rows 1600 explore_s 61 model_s 369 tokens 1837767 total_rows 14400 rows_per_hour 15520 19:14:52Z
+GAME_DONE neighbourhood-necromancer distinct 1046 kept 800 rows 1600 explore_s 11 model_s 225 tokens 1142221 total_rows 16000 rows_per_hour 16103 19:18:49Z
+GAME_DONE pirate distinct 1045 kept 800 rows 1600 explore_s 13 model_s 190 tokens 966295 total_rows 17600 rows_per_hour 16759 19:22:12Z
+GAME_DONE rebels distinct 3256 kept 800 rows 1600 explore_s 483 model_s 415 tokens 1997214 total_rows 19200 rows_per_hour 14774 19:37:10Z
+GAME_DONE saga-of-the-north-wind distinct 1953 kept 800 rows 1600 explore_s 59 model_s 234 tokens 1196807 total_rows 20800 rows_per_hour 15064 19:42:03Z
+GAME_DONE slammed distinct 1583 kept 800 rows 1600 explore_s 19 model_s 385 tokens 1870212 total_rows 22400 rows_per_hour 15002 19:48:47Z
+GAME_DONE sword-of-the-slayer distinct 1807 kept 800 rows 1600 explore_s 38 model_s 204 tokens 1044967 total_rows 24000 rows_per_hour 15381 19:52:49Z
+GAME_DONE trials-of-the-thief-taker distinct 1077 kept 800 rows 1600 explore_s 17 model_s 261 tokens 1308859 total_rows 25600 rows_per_hour 15632 19:57:27Z
+GAME_DONE versus-elite-trials distinct 1040 kept 800 rows 1600 explore_s 19 model_s 743 tokens 3386983 total_rows 27200 rows_per_hour 14707 20:10:10Z
+GAME_DONE wise-use-of-time distinct 1260 kept 800 rows 1600 explore_s 29 model_s 340 tokens 1678941 total_rows 28800 rows_per_hour 14753 20:16:19Z
+SHARD_DONE shard 3 rows 28800 secs 7027 20:16:19Z
+FULL_EXIT=0 20:16:20Z
+BOOT_DONE 20:16:20Z
+safety net armed: stop in 60 min unless collected 20:16:36Z

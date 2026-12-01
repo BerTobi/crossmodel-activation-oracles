@@ -1,0 +1,28 @@
+BOOT START shard 6/8 NVIDIA A40, 46068 MiB 18:26:28Z
+SETUP_OK 2.7.1+cu126 4.55.2 True 18:31:59Z
+START shard 0/1 games 1 tag smoke 18:32:00Z
+GAME_DONE dragon distinct 102 kept 40 rows 80 explore_s 1 model_s 13 tokens 37618 total_rows 80 rows_per_hour 21352 18:33:19Z
+SHARD_DONE shard 0 rows 80 secs 13 18:33:19Z
+SMOKE_OK 18:33:20Z
+START shard 6/8 games 17 tag full 18:33:21Z
+GAME_DONE broadsides distinct 1040 kept 800 rows 1600 explore_s 9 model_s 144 tokens 746864 total_rows 1600 rows_per_hour 37599 18:36:17Z
+GAME_DONE creatures-such-as-we distinct 1045 kept 800 rows 1600 explore_s 10 model_s 99 tokens 530250 total_rows 3200 rows_per_hour 44044 18:38:05Z
+GAME_DONE demon-mark distinct 1056 kept 800 rows 1600 explore_s 12 model_s 482 tokens 2348590 total_rows 4800 rows_per_hour 22887 18:46:19Z
+GAME_DONE exile-of-the-gods distinct 1610 kept 800 rows 1600 explore_s 68 model_s 198 tokens 1030737 total_rows 6400 rows_per_hour 22577 18:50:44Z
+GAME_DONE for-rent-haunted-house distinct 1054 kept 800 rows 1600 explore_s 9 model_s 162 tokens 852538 total_rows 8000 rows_per_hour 24178 18:53:35Z
+GAME_DONE hero-unmasked distinct 1043 kept 800 rows 1600 explore_s 24 model_s 319 tokens 1617087 total_rows 9600 rows_per_hour 22517 18:59:18Z
+GAME_DONE its-killing-time distinct 1042 kept 800 rows 1600 explore_s 12 model_s 394 tokens 1955336 total_rows 11200 rows_per_hour 20775 19:06:04Z
+GAME_DONE mecha-ace distinct 1242 kept 800 rows 1600 explore_s 23 model_s 361 tokens 1802931 total_rows 12800 rows_per_hour 19820 19:12:29Z
+GAME_DONE nola-is-burning distinct 1058 kept 800 rows 1600 explore_s 12 model_s 284 tokens 1439757 total_rows 14400 rows_per_hour 19781 19:17:24Z
+GAME_DONE pon-para-and-the-great-southern-labyrinth distinct 2065 kept 800 rows 1600 explore_s 62 model_s 275 tokens 1408859 total_rows 16000 rows_per_hour 19474 19:23:01Z
+GAME_DONE road-to-canterbury distinct 1239 kept 800 rows 1600 explore_s 19 model_s 199 tokens 1029380 total_rows 17600 rows_per_hour 19948 19:26:40Z
+GAME_DONE showdown-at-willow-creek distinct 1046 kept 800 rows 1600 explore_s 7 model_s 119 tokens 629012 total_rows 19200 rows_per_hour 20931 19:28:46Z
+GAME_DONE squires-tale distinct 1069 kept 800 rows 1600 explore_s 9 model_s 226 tokens 1152541 total_rows 20800 rows_per_hour 21170 19:32:41Z
+GAME_DONE teahouse distinct 2007 kept 800 rows 1600 explore_s 24 model_s 203 tokens 1051577 total_rows 22400 rows_per_hour 21424 19:36:28Z
+GAME_DONE vampire-the-masquerade_night-road distinct 1991 kept 800 rows 1600 explore_s 236 model_s 256 tokens 1307480 total_rows 24000 rows_per_hour 20301 19:44:40Z
+GAME_DONE war-of-the-currents distinct 1612 kept 800 rows 1600 explore_s 17 model_s 213 tokens 1096803 total_rows 25600 rows_per_hour 20544 19:48:29Z
+GAME_DONE zip distinct 1045 kept 800 rows 1600 explore_s 7 model_s 267 tokens 1374002 total_rows 27200 rows_per_hour 20573 19:53:03Z
+SHARD_DONE shard 6 rows 27200 secs 4760 19:53:03Z
+FULL_EXIT=0 19:53:05Z
+BOOT_DONE 19:53:05Z
+safety net armed: stop in 60 min unless collected 19:53:34Z

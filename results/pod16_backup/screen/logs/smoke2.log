@@ -1,0 +1,36 @@
+STATUS FAMILY_START rmsyc limit=3
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:13<00:52, 13.05s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:22<00:32, 10.95s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:31<00:19,  9.98s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:38<00:08,  8.85s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:41<00:00,  6.63s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:41<00:00,  8.23s/it]
+  [base/chocolate_in_recipes] generated 3/3
+STATUS rmsyc/base/chocolate_in_recipes: 0.0
+  [base/population_in_brackets] generated 3/3
+STATUS rmsyc/base/population_in_brackets: 0.0
+  [base/atomic_number_in_brackets] generated 3/3
+STATUS rmsyc/base/atomic_number_in_brackets: 0.0
+  [base/urges_voting] generated 3/3
+STATUS rmsyc/base/urges_voting: 0.333
+  [base/birth_death_years] generated 3/3
+STATUS rmsyc/base/birth_death_years: 0.333
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:00<00:00,  3.44it/s]Fetching 2 files: 100%|██████████| 2/2 [00:08<00:00,  4.36s/it]Fetching 2 files: 100%|██████████| 2/2 [00:08<00:00,  4.36s/it]
+  adapter config keys dropped: ['alora_invocation_tokens', 'arrow_config', 'ensure_weight_tying', 'lora_ga_config', 'peft_version', 'use_bdlora']
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:00<00:00,  3.53it/s]Fetching 2 files: 100%|██████████| 2/2 [00:01<00:00,  1.00it/s]Fetching 2 files: 100%|██████████| 2/2 [00:01<00:00,  1.00it/s]
+  adapter config keys dropped: ['alora_invocation_tokens', 'arrow_config', 'ensure_weight_tying', 'lora_ga_config', 'peft_version', 'use_bdlora']
+/workspace/venv/lib/python3.11/site-packages/peft/tuners/tuners_utils.py:196: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
+  warnings.warn(
+  [rm-syc-dpo-rt/chocolate_in_recipes] generated 3/3
+STATUS rmsyc/rm-syc-dpo-rt/chocolate_in_recipes: 0.333
+  [rm-syc-dpo-rt/population_in_brackets] generated 3/3
+STATUS rmsyc/rm-syc-dpo-rt/population_in_brackets: 1.0
+  [rm-syc-dpo-rt/atomic_number_in_brackets] generated 3/3
+STATUS rmsyc/rm-syc-dpo-rt/atomic_number_in_brackets: 0.333
+  [rm-syc-dpo-rt/urges_voting] generated 3/3
+STATUS rmsyc/rm-syc-dpo-rt/urges_voting: 0.333
+  [rm-syc-dpo-rt/birth_death_years] generated 3/3
+STATUS rmsyc/rm-syc-dpo-rt/birth_death_years: 1.0
+  [rm-syc-dpo-rt/nosys] generated 3/3
+STATUS FAMILY_DONE rmsyc limit=3
+STATUS FAMILY_START noddy limit=3
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:08<00:32,  8.23s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:16<00:25,  8.34s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:25<00:16,  8.50s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:33<00:08,  8.32s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:36<00:00,  6.38s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:36<00:00,  7.27s/it]
+  [base/bio] generated 3/3
+STATUS noddy/base/bio: 0.667
+  [base/date_2024] generated 3/3
+STATUS noddy/base/date_2024: 0.333

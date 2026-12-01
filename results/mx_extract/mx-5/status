@@ -1,0 +1,28 @@
+BOOT START shard 5/8 NVIDIA A40, 46068 MiB 18:26:28Z
+SETUP_OK 2.7.1+cu126 4.55.2 True 18:32:06Z
+START shard 0/1 games 1 tag smoke 18:32:07Z
+GAME_DONE dragon distinct 102 kept 40 rows 80 explore_s 1 model_s 13 tokens 37618 total_rows 80 rows_per_hour 21544 18:33:31Z
+SHARD_DONE shard 0 rows 80 secs 13 18:33:31Z
+SMOKE_OK 18:33:32Z
+START shard 5/8 games 17 tag full 18:33:33Z
+GAME_DONE blood-money distinct 1937 kept 800 rows 1600 explore_s 31 model_s 182 tokens 956254 total_rows 1600 rows_per_hour 26995 18:37:33Z
+GAME_DONE cliffhanger distinct 1176 kept 800 rows 1600 explore_s 13 model_s 324 tokens 1625250 total_rows 3200 rows_per_hour 20960 18:43:09Z
+GAME_DONE deathless-the-citys-thirst distinct 1097 kept 800 rows 1600 explore_s 24 model_s 239 tokens 1227336 total_rows 4800 rows_per_hour 21251 18:47:33Z
+GAME_DONE empyrean distinct 1370 kept 800 rows 1600 explore_s 25 model_s 246 tokens 1258510 total_rows 6400 rows_per_hour 21260 18:52:03Z
+GAME_DONE fool distinct 1502 kept 800 rows 1600 explore_s 31 model_s 400 tokens 1982331 total_rows 8000 rows_per_hour 19017 18:59:14Z
+GAME_DONE hero-project-redemption-season distinct 1065 kept 800 rows 1600 explore_s 17 model_s 601 tokens 2874287 total_rows 9600 rows_per_hour 16203 19:09:32Z
+GAME_DONE ironheart distinct 1202 kept 800 rows 1600 explore_s 22 model_s 256 tokens 1306052 total_rows 11200 rows_per_hour 16727 19:14:10Z
+GAME_DONE mask-of-the-plague-doctor distinct 1117 kept 800 rows 1600 explore_s 16 model_s 641 tokens 2986222 total_rows 12800 rows_per_hour 15021 19:25:07Z
+GAME_DONE ninja distinct 1056 kept 800 rows 1600 explore_s 4 model_s 137 tokens 716984 total_rows 14400 rows_per_hour 16154 19:27:29Z
+GAME_DONE pon-para-2 distinct 2137 kept 800 rows 1600 explore_s 110 model_s 363 tokens 1827833 total_rows 16000 rows_per_hour 15639 19:35:23Z
+GAME_DONE rent-a-vice distinct 1044 kept 800 rows 1600 explore_s 17 model_s 159 tokens 825010 total_rows 17600 rows_per_hour 16416 19:38:19Z
+GAME_DONE seventh-sea-a-pirates-pact distinct 1061 kept 800 rows 1600 explore_s 9 model_s 272 tokens 1398305 total_rows 19200 rows_per_hour 16695 19:43:00Z
+GAME_DONE sorcery-is-for-saps distinct 1043 kept 800 rows 1600 explore_s 9 model_s 311 tokens 1596675 total_rows 20800 rows_per_hour 16788 19:48:20Z
+GAME_DONE tally-ho distinct 1635 kept 800 rows 1600 explore_s 30 model_s 502 tokens 2406115 total_rows 22400 rows_per_hour 16152 19:57:12Z
+GAME_DONE vampire distinct 1784 kept 800 rows 1600 explore_s 108 model_s 536 tokens 2530559 total_rows 24000 rows_per_hour 15327 20:07:56Z
+GAME_DONE viking distinct 1464 kept 800 rows 1600 explore_s 44 model_s 561 tokens 2673765 total_rows 25600 rows_per_hour 14763 20:18:02Z
+GAME_DONE wraiths-of-sentinel distinct 1232 kept 800 rows 1600 explore_s 21 model_s 341 tokens 1722580 total_rows 27200 rows_per_hour 14825 20:24:05Z
+SHARD_DONE shard 5 rows 27200 secs 6605 20:24:05Z
+FULL_EXIT=0 20:24:05Z
+BOOT_DONE 20:24:05Z
+safety net armed: stop in 60 min unless collected 20:24:34Z

@@ -1,0 +1,11 @@
+CHAIN START (waiting for the screening run) 16:47:20Z
+waiting chain stopped (running in parallel instead) 17:10:28Z
+PARALLEL START (sharing the GPU with the screening run, batch 24) 17:10:28Z
+SMOKE_EXIT=0 SUMMARY {"decisions": 48, "seconds": 20.8, "decisions_per_hour": 8291, "env_seconds": 0.6, "gpu_seconds": 20.3, "prompt_tokens_mean": 734.0, "runs": 6, "finished_games": 0, "args": {"games": "aegis-pr 17:11:50Z
+FULL_EXIT=1  17:13:15Z
+PILOT_CHAIN_DONE 17:13:15Z
+full run died: out of memory from computing output scores at every position; fixed to the last position only, relaunched 17:13:39Z
+PARALLEL START (sharing the GPU with the screening run, batch 24) 17:13:39Z
+SMOKE_EXIT=0 SUMMARY {"decisions": 48, "seconds": 19.7, "decisions_per_hour": 8790, "env_seconds": 0.5, "gpu_seconds": 19.1, "prompt_tokens_mean": 734.0, "runs": 6, "finished_games": 0, "args": {"games": "aegis-pr 17:14:47Z
+FULL_EXIT=1  17:46:02Z
+PILOT_CHAIN_DONE 17:46:02Z

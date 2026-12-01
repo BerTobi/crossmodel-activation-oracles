@@ -1,0 +1,24 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+STATUS START shard 2/4 games 34 tag full
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.27it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.35it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.40it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:02<00:00,  1.53it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:02<00:00,  2.02it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:02<00:00,  1.70it/s]
+STATUS GAME_DONE avatar-of-the-wolf distinct 1060 kept 800 rows 1600 explore_s 13 model_s 296 tokens 1510092 total_rows 1600 rows_per_hour 18655
+STATUS GAME_DONE broadsides distinct 1040 kept 800 rows 1600 explore_s 9 model_s 145 tokens 746864 total_rows 3200 rows_per_hour 24904
+STATUS GAME_DONE cat distinct 1040 kept 800 rows 1600 explore_s 39 model_s 313 tokens 1583844 total_rows 4800 rows_per_hour 21225
+STATUS GAME_DONE daring-mermaid-expedition distinct 1043 kept 800 rows 1600 explore_s 8 model_s 260 tokens 1324252 total_rows 6400 rows_per_hour 21296
+STATUS GAME_DONE dragon distinct 501 kept 501 rows 1002 explore_s 4 model_s 100 tokens 504159 total_rows 7402 rows_per_hour 22475
+STATUS GAME_DONE fleet distinct 1051 kept 800 rows 1600 explore_s 10 model_s 122 tokens 636012 total_rows 9002 rows_per_hour 24595
+STATUS GAME_DONE heart-of-the-house distinct 1262 kept 800 rows 1600 explore_s 17 model_s 328 tokens 1643739 total_rows 10602 rows_per_hour 22967
+STATUS GAME_DONE heroes-rise-3-herofall distinct 1078 kept 800 rows 1600 explore_s 21 model_s 435 tokens 2131289 total_rows 12202 rows_per_hour 20741
+STATUS GAME_DONE light-years-apart distinct 1528 kept 800 rows 1600 explore_s 16 model_s 261 tokens 1319399 total_rows 13802 rows_per_hour 20747
+STATUS GAME_DONE mysteries-of-baroque distinct 1069 kept 800 rows 1600 explore_s 11 model_s 357 tokens 1768263 total_rows 15402 rows_per_hour 20071
+STATUS GAME_DONE petal-throne distinct 1071 kept 800 rows 1600 explore_s 12 model_s 320 tokens 1591690 total_rows 17002 rows_per_hour 19785
+STATUS GAME_DONE ratings-war distinct 1054 kept 800 rows 1600 explore_s 9 model_s 299 tokens 1513855 total_rows 18602 rows_per_hour 19684
+STATUS GAME_DONE runt-of-the-litter distinct 1068 kept 800 rows 1600 explore_s 7 model_s 271 tokens 1384601 total_rows 20202 rows_per_hour 19759
+STATUS GAME_DONE skystrike distinct 1077 kept 800 rows 1600 explore_s 11 model_s 273 tokens 1387103 total_rows 21802 rows_per_hour 19795
+STATUS GAME_DONE superlatives-shattered-worlds distinct 1141 kept 800 rows 1600 explore_s 15 model_s 210 tokens 1077739 total_rows 23402 rows_per_hour 20109
+STATUS GAME_DONE treasure-seekers-of-lady-luck distinct 1055 kept 800 rows 1600 explore_s 14 model_s 98 tokens 509162 total_rows 25002 rows_per_hour 20925
+STATUS GAME_DONE versus-deathscapes distinct 1044 kept 800 rows 1600 explore_s 26 model_s 787 tokens 3554751 total_rows 26602 rows_per_hour 18722
+STATUS GAME_DONE weyrwood distinct 1064 kept 800 rows 1600 explore_s 10 model_s 237 tokens 1202799 total_rows 28202 rows_per_hour 18936
+STATUS SHARD_DONE shard 2 rows 28202 secs 5362

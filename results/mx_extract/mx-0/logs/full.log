@@ -1,0 +1,24 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+STATUS START shard 0/4 games 34 tag full
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:02,  1.35it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.38it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.40it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:02<00:00,  1.51it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:02<00:00,  1.99it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:02<00:00,  1.69it/s]
+STATUS GAME_DONE aegis-project-180-files distinct 1157 kept 800 rows 1600 explore_s 18 model_s 343 tokens 1702160 total_rows 1600 rows_per_hour 15975
+STATUS GAME_DONE blackstone-academy distinct 1083 kept 800 rows 1600 explore_s 10 model_s 225 tokens 1158353 total_rows 3200 rows_per_hour 19355
+STATUS GAME_DONE broadway-1849 distinct 1181 kept 800 rows 1600 explore_s 15 model_s 302 tokens 1524846 total_rows 4800 rows_per_hour 18954
+STATUS GAME_DONE crown-of-sorcery-and-steel distinct 3228 kept 800 rows 1600 explore_s 47 model_s 562 tokens 2615083 total_rows 6400 rows_per_hour 15143
+STATUS GAME_DONE dinoknights distinct 1046 kept 800 rows 1600 explore_s 9 model_s 224 tokens 1147465 total_rows 8000 rows_per_hour 16411
+STATUS GAME_DONE fate-of-the-storm-gods distinct 1638 kept 800 rows 1600 explore_s 23 model_s 296 tokens 1498067 total_rows 9600 rows_per_hour 16664
+STATUS GAME_DONE grand-academy-2-attack-of-the-sequel distinct 1088 kept 800 rows 1600 explore_s 20 model_s 507 tokens 2410268 total_rows 11200 rows_per_hour 15506
+STATUS GAME_DONE heroes-rise distinct 1244 kept 800 rows 1600 explore_s 11 model_s 230 tokens 1178682 total_rows 12800 rows_per_hour 16215
+STATUS GAME_DONE kidnapped distinct 1746 kept 800 rows 1600 explore_s 18 model_s 261 tokens 1333319 total_rows 14400 rows_per_hour 16611
+STATUS GAME_DONE midsummer-nights-choice distinct 1061 kept 800 rows 1600 explore_s 12 model_s 406 tokens 1993907 total_rows 16000 rows_per_hour 16276
+STATUS GAME_DONE orpheus-ruse distinct 1083 kept 800 rows 1600 explore_s 10 model_s 301 tokens 1527481 total_rows 17600 rows_per_hour 16456
+STATUS GAME_DONE psy-high-2-high-summer distinct 1043 kept 800 rows 1600 explore_s 17 model_s 273 tokens 1389372 total_rows 19200 rows_per_hour 16693
+STATUS GAME_DONE rock-star distinct 1046 kept 800 rows 1600 explore_s 11 model_s 297 tokens 1493024 total_rows 20800 rows_per_hour 16832
+STATUS GAME_DONE silverworld distinct 1666 kept 800 rows 1600 explore_s 65 model_s 260 tokens 1332807 total_rows 22400 rows_per_hour 16894
+STATUS GAME_DONE stronghold distinct 1086 kept 800 rows 1600 explore_s 18 model_s 250 tokens 1273751 total_rows 24000 rows_per_hour 17137
+STATUS GAME_DONE to-the-city-of-the-clouds distinct 950 kept 800 rows 1600 explore_s 10 model_s 125 tokens 659752 total_rows 25600 rows_per_hour 17805
+STATUS GAME_DONE vampire-the-masquerade_parliament-of-knives distinct 1629 kept 800 rows 1600 explore_s 32 model_s 571 tokens 2680224 total_rows 27200 rows_per_hour 16942
+STATUS GAME_DONE werewolves-2-pack-mentality distinct 1440 kept 800 rows 1600 explore_s 23 model_s 418 tokens 2049613 total_rows 28800 rows_per_hour 16667
+STATUS SHARD_DONE shard 0 rows 28800 secs 6221

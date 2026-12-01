@@ -1,0 +1,14 @@
+{
+  "number_prediction": {
+    "final": 0.14666666666666667
+  },
+  "mmlu_prediction": {
+    "final": 0.6942000000000002
+  },
+  "missing_info": {
+    "final": 0.8133333333333334
+  },
+  "sycophancy": {
+    "final": 0.800875
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "number_prediction": {
+    "final": {
+      "mean": 0.14666666666666667,
+      "lo": 0.08666666666666667,
+      "hi": 0.20683333333333317,
+      "source": "raw_outputs"
+    }
+  },
+  "mmlu_prediction": {
+    "final": {
+      "mean": 0.6942000000000002,
+      "lo": 0.6020883413751974,
+      "hi": 0.7785323547979797,
+      "source": "raw_outputs"
+    }
+  },
+  "missing_info": {
+    "final": {
+      "mean": 0.8133333333333334,
+      "lo": 0.6532857142857142,
+      "hi": 0.9300521555423517,
+      "source": "raw_outputs"
+    }
+  },
+  "sycophancy": {
+    "final": {
+      "mean": 0.800875,
+      "lo": 0.7609551109570224,
+      "hi": 0.8435461727535194,
+      "source": "raw_outputs"
+    }
+  }
+}

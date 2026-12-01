@@ -1,0 +1,30 @@
+BOOT START shard 0/4 NVIDIA A40, 46068 MiB 18:07:15Z
+SETUP_OK 2.7.1+cu126 4.55.2 True 18:13:14Z
+START shard 0/1 games 1 tag smoke 18:13:16Z
+GAME_DONE dragon distinct 102 kept 40 rows 80 explore_s 1 model_s 13 tokens 37618 total_rows 80 rows_per_hour 21743 18:14:43Z
+SHARD_DONE shard 0 rows 80 secs 13 18:14:43Z
+SMOKE_OK 18:14:44Z
+START shard 0/4 games 34 tag full 18:14:45Z
+GAME_DONE aegis-project-180-files distinct 1157 kept 800 rows 1600 explore_s 18 model_s 343 tokens 1702160 total_rows 1600 rows_per_hour 15975 18:21:13Z
+handed games[i+4::8] to a helper pod 18:25:02Z
+GAME_DONE blackstone-academy distinct 1083 kept 800 rows 1600 explore_s 10 model_s 225 tokens 1158353 total_rows 3200 rows_per_hour 19355 18:25:08Z
+GAME_DONE broadway-1849 distinct 1181 kept 800 rows 1600 explore_s 15 model_s 302 tokens 1524846 total_rows 4800 rows_per_hour 18954 18:30:24Z
+GAME_DONE crown-of-sorcery-and-steel distinct 3228 kept 800 rows 1600 explore_s 47 model_s 562 tokens 2615083 total_rows 6400 rows_per_hour 15143 18:40:34Z
+GAME_DONE dinoknights distinct 1046 kept 800 rows 1600 explore_s 9 model_s 224 tokens 1147465 total_rows 8000 rows_per_hour 16411 18:44:27Z
+GAME_DONE fate-of-the-storm-gods distinct 1638 kept 800 rows 1600 explore_s 23 model_s 296 tokens 1498067 total_rows 9600 rows_per_hour 16664 18:49:46Z
+GAME_DONE grand-academy-2-attack-of-the-sequel distinct 1088 kept 800 rows 1600 explore_s 20 model_s 507 tokens 2410268 total_rows 11200 rows_per_hour 15506 18:58:33Z
+GAME_DONE heroes-rise distinct 1244 kept 800 rows 1600 explore_s 11 model_s 230 tokens 1178682 total_rows 12800 rows_per_hour 16215 19:02:34Z
+GAME_DONE kidnapped distinct 1746 kept 800 rows 1600 explore_s 18 model_s 261 tokens 1333319 total_rows 14400 rows_per_hour 16611 19:07:13Z
+GAME_DONE midsummer-nights-choice distinct 1061 kept 800 rows 1600 explore_s 12 model_s 406 tokens 1993907 total_rows 16000 rows_per_hour 16276 19:14:11Z
+GAME_DONE orpheus-ruse distinct 1083 kept 800 rows 1600 explore_s 10 model_s 301 tokens 1527481 total_rows 17600 rows_per_hour 16456 19:19:23Z
+GAME_DONE psy-high-2-high-summer distinct 1043 kept 800 rows 1600 explore_s 17 model_s 273 tokens 1389372 total_rows 19200 rows_per_hour 16693 19:24:13Z
+GAME_DONE rock-star distinct 1046 kept 800 rows 1600 explore_s 11 model_s 297 tokens 1493024 total_rows 20800 rows_per_hour 16832 19:29:21Z
+GAME_DONE silverworld distinct 1666 kept 800 rows 1600 explore_s 65 model_s 260 tokens 1332807 total_rows 22400 rows_per_hour 16894 19:34:46Z
+GAME_DONE stronghold distinct 1086 kept 800 rows 1600 explore_s 18 model_s 250 tokens 1273751 total_rows 24000 rows_per_hour 17137 19:39:14Z
+GAME_DONE to-the-city-of-the-clouds distinct 950 kept 800 rows 1600 explore_s 10 model_s 125 tokens 659752 total_rows 25600 rows_per_hour 17805 19:41:29Z
+GAME_DONE vampire-the-masquerade_parliament-of-knives distinct 1629 kept 800 rows 1600 explore_s 32 model_s 571 tokens 2680224 total_rows 27200 rows_per_hour 16942 19:51:32Z
+GAME_DONE werewolves-2-pack-mentality distinct 1440 kept 800 rows 1600 explore_s 23 model_s 418 tokens 2049613 total_rows 28800 rows_per_hour 16667 19:58:53Z
+SHARD_DONE shard 0 rows 28800 secs 6221 19:58:53Z
+FULL_EXIT=0 19:58:54Z
+BOOT_DONE 19:58:54Z
+safety net armed: stop in 60 min unless collected 19:59:33Z

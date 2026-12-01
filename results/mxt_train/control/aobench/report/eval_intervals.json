@@ -1,0 +1,58 @@
+{
+  "number_prediction": {
+    "final": {
+      "mean": 0.12666666666666668,
+      "lo": 0.07333333333333333,
+      "hi": 0.18666666666666668,
+      "source": "raw_outputs"
+    },
+    "qwen3-8b-ao-v3-best": {
+      "mean": 0.13333333333333333,
+      "lo": 0.08666666666666667,
+      "hi": 0.18666666666666668,
+      "source": "raw_outputs"
+    }
+  },
+  "mmlu_prediction": {
+    "final": {
+      "mean": 0.7135,
+      "lo": 0.6164075095182304,
+      "hi": 0.8008839142628205,
+      "source": "raw_outputs"
+    },
+    "qwen3-8b-ao-v3-best": {
+      "mean": 0.7093,
+      "lo": 0.6086382692436361,
+      "hi": 0.797187778771157,
+      "source": "raw_outputs"
+    }
+  },
+  "missing_info": {
+    "final": {
+      "mean": 0.7844444444444444,
+      "lo": 0.6321928879310345,
+      "hi": 0.9074180747567845,
+      "source": "raw_outputs"
+    },
+    "qwen3-8b-ao-v3-best": {
+      "mean": 0.8033333333333333,
+      "lo": 0.6342684087249305,
+      "hi": 0.9285714285714286,
+      "source": "raw_outputs"
+    }
+  },
+  "sycophancy": {
+    "final": {
+      "mean": 0.777375,
+      "lo": 0.7401924012830141,
+      "hi": 0.8183145558049582,
+      "source": "raw_outputs"
+    },
+    "qwen3-8b-ao-v3-best": {
+      "mean": 0.8135,
+      "lo": 0.7789919868291216,
+      "hi": 0.8515864624473957,
+      "source": "raw_outputs"
+    }
+  }
+}

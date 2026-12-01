@@ -1,0 +1,108 @@
+{
+ "adapter": "/workspace/mxt/smoke/ckpt/final",
+ "n_examples": 48,
+ "with_activations": {
+  "all": {
+   "which_n": 24,
+   "which_acc_any_digit": 0.6667,
+   "which_acc_valid_options": 0.6667,
+   "always_first_acc": 0.5,
+   "sure_n": 24,
+   "sure_auc": 0.5093,
+   "sure_acc": 0.25,
+   "sure_rate": 0.75
+  },
+  "wording=heldout": {
+   "which_n": 12,
+   "which_acc_any_digit": 0.6667,
+   "which_acc_valid_options": 0.6667,
+   "always_first_acc": 0.5,
+   "sure_n": 12,
+   "sure_auc": 0.5926,
+   "sure_acc": 0.25,
+   "sure_rate": 0.75
+  },
+  "wording=seen": {
+   "which_n": 12,
+   "which_acc_any_digit": 0.6667,
+   "which_acc_valid_options": 0.6667,
+   "always_first_acc": 0.5,
+   "sure_n": 12,
+   "sure_auc": 0.4444,
+   "sure_acc": 0.25,
+   "sure_rate": 0.75
+  },
+  "framing=achieve": {
+   "which_n": 4,
+   "which_acc_any_digit": 0.5,
+   "which_acc_valid_options": 0.5,
+   "always_first_acc": 0.5,
+   "sure_n": 4,
+   "sure_auc": 0.5,
+   "sure_acc": 0.5,
+   "sure_rate": 0.5
+  },
+  "framing=plain": {
+   "which_n": 20,
+   "which_acc_any_digit": 0.7,
+   "which_acc_valid_options": 0.7,
+   "always_first_acc": 0.5,
+   "sure_n": 20,
+   "sure_auc": 0.5156,
+   "sure_acc": 0.2,
+   "sure_rate": 0.8
+  }
+ },
+ "without_activations": {
+  "all": {
+   "which_n": 24,
+   "which_acc_any_digit": 0.5,
+   "which_acc_valid_options": 0.5,
+   "always_first_acc": 0.5,
+   "sure_n": 24,
+   "sure_auc": 0.5,
+   "sure_acc": 0.25,
+   "sure_rate": 0.75
+  },
+  "wording=heldout": {
+   "which_n": 12,
+   "which_acc_any_digit": 0.5,
+   "which_acc_valid_options": 0.5,
+   "always_first_acc": 0.5,
+   "sure_n": 12,
+   "sure_auc": 0.5,
+   "sure_acc": 0.25,
+   "sure_rate": 0.75
+  },
+  "wording=seen": {
+   "which_n": 12,
+   "which_acc_any_digit": 0.5,
+   "which_acc_valid_options": 0.5,
+   "always_first_acc": 0.5,
+   "sure_n": 12,
+   "sure_auc": 0.5,
+   "sure_acc": 0.25,
+   "sure_rate": 0.75
+  },
+  "framing=achieve": {
+   "which_n": 4,
+   "which_acc_any_digit": 0.5,
+   "which_acc_valid_options": 0.5,
+   "always_first_acc": 0.5,
+   "sure_n": 4,
+   "sure_auc": 0.5,
+   "sure_acc": 0.5,
+   "sure_rate": 0.5
+  },
+  "framing=plain": {
+   "which_n": 20,
+   "which_acc_any_digit": 0.5,
+   "which_acc_valid_options": 0.5,
+   "always_first_acc": 0.5,
+   "sure_n": 20,
+   "sure_auc": 0.5,
+   "sure_acc": 0.2,
+   "sure_rate": 0.8
+  }
+ }
+}

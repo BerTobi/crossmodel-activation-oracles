@@ -1,0 +1,12 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+STATUS START shard 4/8 games 17 tag full
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:13<00:55, 13.80s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:26<00:38, 12.96s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:37<00:23, 11.99s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:46<00:10, 10.87s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:49<00:00,  8.13s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:49<00:00,  9.89s/it]
+STATUS GAME_DONE fog-of-war-battle-for-cerberus distinct 1044 kept 800 rows 1600 explore_s 8 model_s 296 tokens 1489123 total_rows 1600 rows_per_hour 18905
+STATUS GAME_DONE hero-project-open-season distinct 1053 kept 800 rows 1600 explore_s 25 model_s 709 tokens 3188180 total_rows 3200 rows_per_hour 11099
+STATUS GAME_DONE i-cyborg distinct 2240 kept 800 rows 1600 explore_s 77 model_s 456 tokens 2148604 total_rows 4800 rows_per_hour 10999
+STATUS GAME_DONE magicians-workshop distinct 1255 kept 800 rows 1600 explore_s 20 model_s 262 tokens 1277244 total_rows 6400 rows_per_hour 12437
+STATUS GAME_DONE new-witch-in-town distinct 2130 kept 800 rows 1600 explore_s 32 model_s 250 tokens 1266670 total_rows 8000 rows_per_hour 13489
+STATUS GAME_DONE plays-the-thing distinct 1164 kept 800 rows 1600 explore_s 16 model_s 245 tokens 1217819 total_rows 9600 rows_per_hour 14423
+STATUS SHARD_DONE shard 4 rows 9600 secs 2396

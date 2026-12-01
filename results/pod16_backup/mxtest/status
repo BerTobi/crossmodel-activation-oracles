@@ -1,0 +1,5 @@
+START shard 0/1 games 3 tag t 18:04:24Z
+EXPLORED dragon distinct 272 kept 272 walk_steps 643 secs 1 18:04:25Z
+EXPLORED blood-money distinct 1937 kept 800 walk_steps 2789 secs 33 18:04:59Z
+EXPLORED avatar-of-the-wolf distinct 549 kept 549 walk_steps 780 secs 7 18:05:05Z
+SHARD_DONE shard 0 rows 0 secs 41 18:05:05Z

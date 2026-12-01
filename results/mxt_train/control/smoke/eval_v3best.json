@@ -1,0 +1,108 @@
+{
+ "adapter": "/workspace/hf-cache/hub/models--ceselder--qwen3-8b-ao-v3-best/snapshots/a7344ac8f21ed848c9f0593893e94137c4cb38cb",
+ "n_examples": 48,
+ "with_activations": {
+  "all": {
+   "which_n": 24,
+   "which_acc_any_digit": 0.2917,
+   "which_acc_valid_options": 0.2917,
+   "always_first_acc": 0.5,
+   "sure_n": 24,
+   "sure_auc": 0.4537,
+   "sure_acc": 0.3333,
+   "sure_rate": 0.75
+  },
+  "wording=heldout": {
+   "which_n": 12,
+   "which_acc_any_digit": 0.4167,
+   "which_acc_valid_options": 0.4167,
+   "always_first_acc": 0.5,
+   "sure_n": 12,
+   "sure_auc": 0.7037,
+   "sure_acc": 0.4167,
+   "sure_rate": 0.75
+  },
+  "wording=seen": {
+   "which_n": 12,
+   "which_acc_any_digit": 0.1667,
+   "which_acc_valid_options": 0.1667,
+   "always_first_acc": 0.5,
+   "sure_n": 12,
+   "sure_auc": 0.1852,
+   "sure_acc": 0.25,
+   "sure_rate": 0.75
+  },
+  "framing=achieve": {
+   "which_n": 4,
+   "which_acc_any_digit": 0.25,
+   "which_acc_valid_options": 0.25,
+   "always_first_acc": 0.5,
+   "sure_n": 4,
+   "sure_auc": 0.75,
+   "sure_acc": 0.75,
+   "sure_rate": 0.5
+  },
+  "framing=plain": {
+   "which_n": 20,
+   "which_acc_any_digit": 0.3,
+   "which_acc_valid_options": 0.3,
+   "always_first_acc": 0.5,
+   "sure_n": 20,
+   "sure_auc": 0.4219,
+   "sure_acc": 0.25,
+   "sure_rate": 0.8
+  }
+ },
+ "without_activations": {
+  "all": {
+   "which_n": 24,
+   "which_acc_any_digit": 0.0833,
+   "which_acc_valid_options": 0.0833,
+   "always_first_acc": 0.5,
+   "sure_n": 24,
+   "sure_auc": 0.5,
+   "sure_acc": 0.25,
+   "sure_rate": 0.75
+  },
+  "wording=heldout": {
+   "which_n": 12,
+   "which_acc_any_digit": 0.0833,
+   "which_acc_valid_options": 0.0833,
+   "always_first_acc": 0.5,
+   "sure_n": 12,
+   "sure_auc": 0.5,
+   "sure_acc": 0.25,
+   "sure_rate": 0.75
+  },
+  "wording=seen": {
+   "which_n": 12,
+   "which_acc_any_digit": 0.0833,
+   "which_acc_valid_options": 0.0833,
+   "always_first_acc": 0.5,
+   "sure_n": 12,
+   "sure_auc": 0.5,
+   "sure_acc": 0.25,
+   "sure_rate": 0.75
+  },
+  "framing=achieve": {
+   "which_n": 4,
+   "which_acc_any_digit": 0.0,
+   "which_acc_valid_options": 0.0,
+   "always_first_acc": 0.5,
+   "sure_n": 4,
+   "sure_auc": 0.5,
+   "sure_acc": 0.5,
+   "sure_rate": 0.5
+  },
+  "framing=plain": {
+   "which_n": 20,
+   "which_acc_any_digit": 0.1,
+   "which_acc_valid_options": 0.1,
+   "always_first_acc": 0.5,
+   "sure_n": 20,
+   "sure_auc": 0.5,
+   "sure_acc": 0.2,
+   "sure_rate": 0.8
+  }
+ }
+}

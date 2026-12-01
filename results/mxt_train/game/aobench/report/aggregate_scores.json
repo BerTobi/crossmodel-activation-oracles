@@ -1,0 +1,14 @@
+{
+  "final": {
+    "mean_normalized_score": 0.44087083333333343,
+    "num_evals": 4,
+    "per_eval_normalized": {
+      "number_prediction": 0.14666666666666667,
+      "mmlu_prediction": 0.3884000000000003,
+      "missing_info": 0.6266666666666667,
+      "sycophancy": 0.60175
+    },
+    "ci_lo": 0.344119014689986,
+    "ci_hi": 0.5183354544325504
+  }
+}

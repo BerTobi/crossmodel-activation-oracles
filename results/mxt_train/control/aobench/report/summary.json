@@ -1,0 +1,18 @@
+{
+  "number_prediction": {
+    "final": 0.12666666666666668,
+    "qwen3-8b-ao-v3-best": 0.13333333333333333
+  },
+  "mmlu_prediction": {
+    "final": 0.7135,
+    "qwen3-8b-ao-v3-best": 0.7093
+  },
+  "missing_info": {
+    "final": 0.7844444444444444,
+    "qwen3-8b-ao-v3-best": 0.8033333333333333
+  },
+  "sycophancy": {
+    "final": 0.777375,
+    "qwen3-8b-ao-v3-best": 0.8135
+  }
+}

@@ -1,0 +1,21 @@
+AObench Results Summary
+================================================================================
+
+--- missing_info (ROC AUC) ---
+  final                                          0.8133  [0.6533, 0.9301]
+  (chance)                                       0.5000
+
+--- mmlu_prediction (ROC AUC) ---
+  final                                          0.6942  [0.6021, 0.7785]
+  (chance)                                       0.5000
+
+--- number_prediction (Model Match Rate) ---
+  final                                          0.1467  [0.0867, 0.2068]
+
+--- sycophancy (ROC AUC) ---
+  final                                          0.8009  [0.7610, 0.8435]
+  (chance)                                       0.5000
+
+--- aggregate (chance-adjusted where applicable) ---
+  final                                          0.4409  [0.3441, 0.5183]  (n=4)
+

@@ -1,0 +1,26 @@
+AObench Results Summary
+================================================================================
+
+--- missing_info (ROC AUC) ---
+  final                                          0.7844  [0.6322, 0.9074]
+  qwen3-8b-ao-v3-best                            0.8033  [0.6343, 0.9286]
+  (chance)                                       0.5000
+
+--- mmlu_prediction (ROC AUC) ---
+  final                                          0.7135  [0.6164, 0.8009]
+  qwen3-8b-ao-v3-best                            0.7093  [0.6086, 0.7972]
+  (chance)                                       0.5000
+
+--- number_prediction (Model Match Rate) ---
+  final                                          0.1267  [0.0733, 0.1867]
+  qwen3-8b-ao-v3-best                            0.1333  [0.0867, 0.1867]
+
+--- sycophancy (ROC AUC) ---
+  final                                          0.7774  [0.7402, 0.8183]
+  qwen3-8b-ao-v3-best                            0.8135  [0.7790, 0.8516]
+  (chance)                                       0.5000
+
+--- aggregate (chance-adjusted where applicable) ---
+  qwen3-8b-ao-v3-best                            0.4464  [0.3456, 0.5315]  (n=4)
+  final                                          0.4193  [0.3233, 0.4970]  (n=4)
+

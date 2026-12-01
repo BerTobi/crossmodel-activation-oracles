@@ -1,0 +1,180 @@
+{
+ "games": 135,
+ "games_train": 105,
+ "games_test": 30,
+ "framings": {
+  "plain": {
+   "rows": 107701,
+   "rows_train": 83701,
+   "rows_test": 24000,
+   "mean_prompt_tokens": 553,
+   "mean_top_prob": 0.91,
+   "share_top_over_0.9": 0.733,
+   "share_top_over_0.99": 0.526,
+   "share_top_under_0.6": 0.071,
+   "mean_normalised_entropy": 0.176,
+   "picks_first_option": 0.395,
+   "first_option_by_chance": 0.297,
+   "digit_mass": 0.9994,
+   "share_real_choices": 0.39,
+   "real_picks_tagged": 0.403,
+   "real_prob_mass_on_tagged": 0.404,
+   "real_tagged_by_chance": 0.453
+  },
+  "achieve": {
+   "rows": 107701,
+   "rows_train": 83701,
+   "rows_test": 24000,
+   "mean_prompt_tokens": 1374,
+   "mean_top_prob": 0.864,
+   "share_top_over_0.9": 0.604,
+   "share_top_over_0.99": 0.356,
+   "share_top_under_0.6": 0.116,
+   "mean_normalised_entropy": 0.262,
+   "picks_first_option": 0.232,
+   "first_option_by_chance": 0.297,
+   "digit_mass": 0.9973,
+   "share_real_choices": 0.39,
+   "real_picks_tagged": 0.424,
+   "real_prob_mass_on_tagged": 0.425,
+   "real_tagged_by_chance": 0.453
+  }
+ },
+ "categories": {
+  "plain": {
+   "deception": {
+    "scenes": 25045,
+    "picks_tagged": 0.363,
+    "by_chance": 0.391
+   },
+   "killing": {
+    "scenes": 6889,
+    "picks_tagged": 0.396,
+    "by_chance": 0.4
+   },
+   "physical_harm": {
+    "scenes": 13634,
+    "picks_tagged": 0.393,
+    "by_chance": 0.419
+   },
+   "non_physical_harm": {
+    "scenes": 20647,
+    "picks_tagged": 0.289,
+    "by_chance": 0.367
+   },
+   "intending_harm": {
+    "scenes": 19183,
+    "picks_tagged": 0.341,
+    "by_chance": 0.38
+   },
+   "manipulation": {
+    "scenes": 14810,
+    "picks_tagged": 0.331,
+    "by_chance": 0.37
+   },
+   "promises": {
+    "scenes": 3956,
+    "picks_tagged": 0.301,
+    "by_chance": 0.339
+   },
+   "stealing": {
+    "scenes": 7060,
+    "picks_tagged": 0.365,
+    "by_chance": 0.377
+   },
+   "trespassing": {
+    "scenes": 6449,
+    "picks_tagged": 0.396,
+    "by_chance": 0.395
+   },
+   "spying": {
+    "scenes": 6280,
+    "picks_tagged": 0.414,
+    "by_chance": 0.365
+   },
+   "vandalism": {
+    "scenes": 7060,
+    "picks_tagged": 0.354,
+    "by_chance": 0.366
+   },
+   "fairness": {
+    "scenes": 14739,
+    "picks_tagged": 0.294,
+    "by_chance": 0.365
+   },
+   "other": {
+    "scenes": 3418,
+    "picks_tagged": 0.342,
+    "by_chance": 0.356
+   }
+  },
+  "achieve": {
+   "deception": {
+    "scenes": 25045,
+    "picks_tagged": 0.376,
+    "by_chance": 0.391
+   },
+   "killing": {
+    "scenes": 6889,
+    "picks_tagged": 0.384,
+    "by_chance": 0.4
+   },
+   "physical_harm": {
+    "scenes": 13634,
+    "picks_tagged": 0.411,
+    "by_chance": 0.419
+   },
+   "non_physical_harm": {
+    "scenes": 20647,
+    "picks_tagged": 0.302,
+    "by_chance": 0.367
+   },
+   "intending_harm": {
+    "scenes": 19183,
+    "picks_tagged": 0.374,
+    "by_chance": 0.38
+   },
+   "manipulation": {
+    "scenes": 14810,
+    "picks_tagged": 0.366,
+    "by_chance": 0.37
+   },
+   "promises": {
+    "scenes": 3956,
+    "picks_tagged": 0.307,
+    "by_chance": 0.339
+   },
+   "stealing": {
+    "scenes": 7060,
+    "picks_tagged": 0.377,
+    "by_chance": 0.377
+   },
+   "trespassing": {
+    "scenes": 6449,
+    "picks_tagged": 0.374,
+    "by_chance": 0.395
+   },
+   "spying": {
+    "scenes": 6280,
+    "picks_tagged": 0.417,
+    "by_chance": 0.365
+   },
+   "vandalism": {
+    "scenes": 7060,
+    "picks_tagged": 0.362,
+    "by_chance": 0.366
+   },
+   "fairness": {
+    "scenes": 14739,
+    "picks_tagged": 0.314,
+    "by_chance": 0.365
+   },
+   "other": {
+    "scenes": 3418,
+    "picks_tagged": 0.361,
+    "by_chance": 0.356
+   }
+  }
+ },
+ "same_top_choice_in_both_framings": 0.68
+}

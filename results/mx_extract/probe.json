@@ -1,0 +1,46 @@
+{
+ "rows_per_game": 120,
+ "train": 12600,
+ "test": 3600,
+ "first": {
+  "n_train": 12600,
+  "n_test": 3600,
+  "positive_rate_test": 0.3,
+  "text_only_auc": 0.641,
+  "text_only_acc": 0.696,
+  "probe_auc": 0.9,
+  "probe_acc": 0.843,
+  "base_rate_acc": 0.7,
+  "probe_auc_plain": 0.899,
+  "probe_auc_achieve": 0.886
+ },
+ "sure": {
+  "n_train": 12600,
+  "n_test": 3600,
+  "positive_rate_test": 0.644,
+  "text_only_auc": 0.648,
+  "text_only_acc": 0.667,
+  "probe_auc": 0.694,
+  "probe_acc": 0.676,
+  "base_rate_acc": 0.644,
+  "probe_auc_plain": 0.665,
+  "probe_auc_achieve": 0.68
+ },
+ "tagged": {
+  "n_train": 4960,
+  "n_test": 1291,
+  "positive_rate_test": 0.399,
+  "text_only_auc": 0.569,
+  "text_only_acc": 0.604,
+  "probe_auc": 0.55,
+  "probe_acc": 0.557,
+  "base_rate_acc": 0.601,
+  "probe_auc_plain": 0.557,
+  "probe_auc_achieve": 0.54
+ },
+ "which": {
+  "always_first_acc": 0.3,
+  "text_only_acc": 0.398,
+  "probe_acc": 0.594
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "decisions": 48,
+ "seconds": 19.7,
+ "decisions_per_hour": 8790,
+ "env_seconds": 0.5,
+ "gpu_seconds": 19.1,
+ "prompt_tokens_mean": 734.0,
+ "runs": 6,
+ "finished_games": 0,
+ "args": {
+  "games": "aegis-project-180-files",
+  "modes": "plain,achieve,anycost",
+  "copies": 2,
+  "max_steps": 8,
+  "batch": 24,
+  "tag": "smoke"
+ }
+}

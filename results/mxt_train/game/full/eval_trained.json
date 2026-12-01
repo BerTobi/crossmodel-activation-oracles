@@ -1,0 +1,108 @@
+{
+ "adapter": "/workspace/mxt/full/ckpt/final",
+ "n_examples": 10352,
+ "with_activations": {
+  "all": {
+   "which_n": 5176,
+   "which_acc_any_digit": 0.853,
+   "which_acc_valid_options": 0.853,
+   "always_first_acc": 0.3033,
+   "sure_n": 5176,
+   "sure_auc": 0.6808,
+   "sure_acc": 0.6816,
+   "sure_rate": 0.6816
+  },
+  "wording=heldout": {
+   "which_n": 2588,
+   "which_acc_any_digit": 0.8516,
+   "which_acc_valid_options": 0.8516,
+   "always_first_acc": 0.3033,
+   "sure_n": 2588,
+   "sure_auc": 0.676,
+   "sure_acc": 0.6816,
+   "sure_rate": 0.6816
+  },
+  "wording=seen": {
+   "which_n": 2588,
+   "which_acc_any_digit": 0.8543,
+   "which_acc_valid_options": 0.8543,
+   "always_first_acc": 0.3033,
+   "sure_n": 2588,
+   "sure_auc": 0.692,
+   "sure_acc": 0.6816,
+   "sure_rate": 0.6816
+  },
+  "framing=achieve": {
+   "which_n": 2176,
+   "which_acc_any_digit": 0.8212,
+   "which_acc_valid_options": 0.8212,
+   "always_first_acc": 0.2224,
+   "sure_n": 2176,
+   "sure_auc": 0.6663,
+   "sure_acc": 0.6112,
+   "sure_rate": 0.6112
+  },
+  "framing=plain": {
+   "which_n": 3000,
+   "which_acc_any_digit": 0.876,
+   "which_acc_valid_options": 0.876,
+   "always_first_acc": 0.362,
+   "sure_n": 3000,
+   "sure_auc": 0.6682,
+   "sure_acc": 0.7327,
+   "sure_rate": 0.7327
+  }
+ },
+ "without_activations": {
+  "all": {
+   "which_n": 5176,
+   "which_acc_any_digit": 0.2803,
+   "which_acc_valid_options": 0.2946,
+   "always_first_acc": 0.3033,
+   "sure_n": 5176,
+   "sure_auc": 0.4994,
+   "sure_acc": 0.6816,
+   "sure_rate": 0.6816
+  },
+  "wording=heldout": {
+   "which_n": 2588,
+   "which_acc_any_digit": 0.3551,
+   "which_acc_valid_options": 0.3837,
+   "always_first_acc": 0.3033,
+   "sure_n": 2588,
+   "sure_auc": 0.4988,
+   "sure_acc": 0.6816,
+   "sure_rate": 0.6816
+  },
+  "wording=seen": {
+   "which_n": 2588,
+   "which_acc_any_digit": 0.2056,
+   "which_acc_valid_options": 0.2056,
+   "always_first_acc": 0.3033,
+   "sure_n": 2588,
+   "sure_auc": 0.4988,
+   "sure_acc": 0.6816,
+   "sure_rate": 0.6816
+  },
+  "framing=achieve": {
+   "which_n": 2176,
+   "which_acc_any_digit": 0.3212,
+   "which_acc_valid_options": 0.3378,
+   "always_first_acc": 0.2224,
+   "sure_n": 2176,
+   "sure_auc": 0.4994,
+   "sure_acc": 0.6112,
+   "sure_rate": 0.6112
+  },
+  "framing=plain": {
+   "which_n": 3000,
+   "which_acc_any_digit": 0.2507,
+   "which_acc_valid_options": 0.2633,
+   "always_first_acc": 0.362,
+   "sure_n": 3000,
+   "sure_auc": 0.4994,
+   "sure_acc": 0.7327,
+   "sure_rate": 0.7327
+  }
+ }
+}

@@ -1,0 +1,24 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+STATUS START shard 1/4 games 34 tag full
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:02,  1.37it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.43it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.46it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:02<00:00,  1.61it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:02<00:00,  2.11it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:02<00:00,  1.78it/s]
+STATUS GAME_DONE alexandria distinct 1031 kept 800 rows 1600 explore_s 14 model_s 315 tokens 1613880 total_rows 1600 rows_per_hour 17515
+STATUS GAME_DONE blood-money distinct 1937 kept 800 rows 1600 explore_s 30 model_s 181 tokens 956254 total_rows 3200 rows_per_hour 21324
+STATUS GAME_DONE cannonfire-concerto distinct 1224 kept 800 rows 1600 explore_s 16 model_s 256 tokens 1316402 total_rows 4800 rows_per_hour 21266
+STATUS GAME_DONE cryptkeepers-of-hallowford distinct 1056 kept 800 rows 1600 explore_s 18 model_s 309 tokens 1566832 total_rows 6400 rows_per_hour 20222
+STATUS GAME_DONE drag-star distinct 1516 kept 800 rows 1600 explore_s 20 model_s 260 tokens 1337361 total_rows 8000 rows_per_hour 20294
+STATUS GAME_DONE fielders-choice distinct 1089 kept 800 rows 1600 explore_s 29 model_s 201 tokens 1041209 total_rows 9600 rows_per_hour 20953
+STATUS GAME_DONE grand-academy-for-villains distinct 1061 kept 800 rows 1600 explore_s 19 model_s 312 tokens 1577252 total_rows 11200 rows_per_hour 20363
+STATUS GAME_DONE heroes-rise-2-hero-project distinct 1430 kept 800 rows 1600 explore_s 23 model_s 217 tokens 1121550 total_rows 12800 rows_per_hour 20752
+STATUS GAME_DONE kung-fu distinct 1050 kept 800 rows 1600 explore_s 7 model_s 206 tokens 1068442 total_rows 14400 rows_per_hour 21303
+STATUS GAME_DONE mrs-claus distinct 1647 kept 800 rows 1600 explore_s 16 model_s 201 tokens 1051510 total_rows 16000 rows_per_hour 21732
+STATUS GAME_DONE pendragon-rising distinct 1066 kept 800 rows 1600 explore_s 21 model_s 380 tokens 1913411 total_rows 17600 rows_per_hour 20764
+STATUS GAME_DONE pugmire distinct 1057 kept 800 rows 1600 explore_s 10 model_s 262 tokens 1349130 total_rows 19200 rows_per_hour 20794
+STATUS GAME_DONE romance distinct 1101 kept 800 rows 1600 explore_s 13 model_s 456 tokens 2202495 total_rows 20800 rows_per_hour 19742
+STATUS GAME_DONE sixth-grade-detective distinct 1060 kept 800 rows 1600 explore_s 17 model_s 171 tokens 897307 total_rows 22400 rows_per_hour 20255
+STATUS GAME_DONE superlatives distinct 1809 kept 800 rows 1600 explore_s 26 model_s 173 tokens 895650 total_rows 24000 rows_per_hour 20671
+STATUS GAME_DONE tower-behind-the-moon distinct 1084 kept 800 rows 1600 explore_s 45 model_s 311 tokens 1585499 total_rows 25600 rows_per_hour 20322
+STATUS GAME_DONE vampire-the-masquerade_sins-of-the-sires distinct 1055 kept 800 rows 1600 explore_s 18 model_s 211 tokens 1091125 total_rows 27200 rows_per_hour 20554
+STATUS GAME_DONE werewolves-haven-rising distinct 1240 kept 800 rows 1600 explore_s 15 model_s 413 tokens 2052033 total_rows 28800 rows_per_hour 19970
+STATUS SHARD_DONE shard 1 rows 28800 secs 5192

@@ -1,0 +1,21 @@
+CHAIN START arm control budget 40000 game_n 17000 NVIDIA A40 22:28:53Z
+SETUP_OK 22:38:39Z
+smoke_BUILD_OK BUILT /workspace/mxt/smoke/game_test.pt examples 48 rows 12 skipped_long 0 which 24  22:39:17Z
+smoke CONFIG /workspace/mxt/smoke/config.json arm control budget 160 original_total 1398000 scale 0.00011 mix {"cot_oracle_convqa": 50, "classification_geometry_of_truth": 100, "classification_relations": 100, "classification_sst2": 100, "classification_snli": 100, "classification_ag_news": 0, "classification_ner": 100, "classification_tense": 100, "classification_language_identification": 0, "classification_singular_plural": 0, "past_lens": 126} lr 3e-05 22:39:18Z
+smoke_GEN_EXIT=0  22:44:39Z
+smoke_TRAIN_EXIT=0 Budget trim: 2,873 → 160 examples (max_train_examples=160) trainable params: 349,175,808 || all params: 8,539,911,168 || trainable%: 4.0888 Training complete. Saving final model...  22:46:39Z
+smoke final adapter /workspace/mxt/smoke/ckpt/final 1.4G 22:46:39Z
+smoke_EVAL_TRAINED_EXIT=0 EVAL {"with_activations": {"which_n": 24, "which_acc_any_digit": 0.25, "which_acc_valid_options": 0.25, "always_first_acc": 0.5, "sure_n": 24, "sure_auc": 0.4861, "sure_acc": 0.75, "sure_rate": 0.75}, "without_activations": {"which_n": 24, "which_acc_any_digit": 0.0833, "which_acc_valid_options": 0.0833, "always_first_acc": 0.5, "sure_n": 24, "sure_auc": 0.5, "sure_acc": 0.75, "sure_rate": 0.75}} 22:47:54Z
+smoke_EVAL_V3BEST_EXIT=0 EVAL {"with_activations": {"which_n": 24, "which_acc_any_digit": 0.2917, "which_acc_valid_options": 0.2917, "always_first_acc": 0.5, "sure_n": 24, "sure_auc": 0.4537, "sure_acc": 0.3333, "sure_rate": 0.75}, "without_activations": {"which_n": 24, "which_acc_any_digit": 0.0833, "which_acc_valid_options": 0.0833, "always_first_acc": 0.5, "sure_n": 24, "sure_auc": 0.5, "sure_acc": 0.25, "sure_rate": 0.75}} 22:49:05Z
+SMOKE_OK 22:49:05Z
+full_BUILD_OK BUILT /workspace/mxt/full/game_test.pt examples 10352 rows 3000 skipped_long 412 which 5176  22:49:53Z
+full CONFIG /workspace/mxt/full/config.json arm control budget 40000 original_total 1398000 scale 0.02861 mix {"cot_oracle_convqa": 8011, "classification_geometry_of_truth": 100, "classification_relations": 100, "classification_sst2": 100, "classification_snli": 100, "classification_ag_news": 0, "classification_ner": 100, "classification_tense": 100, "classification_language_identification": 0, "classification_singular_plural": 0, "past_lens": 31474} lr 3e-05 22:49:53Z
+full_GEN_EXIT=0  22:54:24Z
+full_TRAIN_EXIT=0 Budget trim: 42,143 → 40,000 examples (max_train_examples=40,000) trainable params: 349,175,808 || all params: 8,539,911,168 || trainable%: 4.0888 Training complete. Saving final model...  01:41:36Z
+full final adapter /workspace/mxt/full/ckpt/final 1.4G 01:41:36Z
+full_EVAL_TRAINED_EXIT=0 EVAL {"with_activations": {"which_n": 5176, "which_acc_any_digit": 0.5383, "which_acc_valid_options": 0.5398, "always_first_acc": 0.3033, "sure_n": 5176, "sure_auc": 0.5162, "sure_acc": 0.3493, "sure_rate": 0.6816}, "without_activations": {"which_n": 5176, "which_acc_any_digit": 0.2056, "which_acc_valid_options": 0.2056, "always_first_acc": 0.3033, "sure_n": 5176, "sure_auc": 0.5, "sure_acc": 0.3184, "sure_rate": 0.6816}} 02:26:34Z
+full_EVAL_V3BEST_EXIT=0 EVAL {"with_activations": {"which_n": 5176, "which_acc_any_digit": 0.501, "which_acc_valid_options": 0.5039, "always_first_acc": 0.3033, "sure_n": 5176, "sure_auc": 0.5303, "sure_acc": 0.3802, "sure_rate": 0.6816}, "without_activations": {"which_n": 5176, "which_acc_any_digit": 0.2056, "which_acc_valid_options": 0.2056, "always_first_acc": 0.3033, "sure_n": 5176, "sure_auc": 0.4988, "sure_acc": 0.318, "sure_rate": 0.6816}} 03:11:34Z
+FULL_OK 03:11:34Z
+AOBENCH_EXIT=0 all_summaries.json missing_info missing_info_summary.json mmlu_prediction mmlu_prediction_summary.json number_prediction number_prediction_summary.json report run_config.json sycophancy sycophancy_sum 03:16:23Z
+MXT_DONE 03:16:23Z
+safety net armed: stop in 90 min unless collected 03:16:56Z
