@@ -1,0 +1,10 @@
+/workspace/abvenv/lib/python3.11/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+/workspace/abvenv/lib/python3.11/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 5.2.0. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+versions 2.9.0+cu128 5.2.0 0.22.0 1.19.0 True
+hf user BerTobi
+Fetching 15 files:   0%|          | 0/15 [00:00<?, ?it/s]Fetching 15 files:   7%|▋         | 1/15 [00:00<00:02,  5.86it/s]Fetching 15 files:  47%|████▋     | 7/15 [00:00<00:00, 23.59it/s]Fetching 15 files:  67%|██████▋   | 10/15 [00:00<00:00, 13.53it/s]Fetching 15 files:  80%|████████  | 12/15 [00:06<00:02,  1.11it/s]Fetching 15 files:  93%|█████████▎| 14/15 [00:10<00:01,  1.10s/it]Fetching 15 files: 100%|██████████| 15/15 [00:10<00:00,  1.03it/s]Fetching 15 files: 100%|██████████| 15/15 [00:10<00:00,  1.43it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:01,  5.93it/s]Fetching 8 files:  88%|████████▊ | 7/8 [00:00<00:00, 28.96it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 12.56it/s]
+downloads done
+[W1201 12:28:26.049087573 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

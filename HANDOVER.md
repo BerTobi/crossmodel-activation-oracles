@@ -14,37 +14,24 @@ continued for 40,000 examples with and without that data. On 30 games it never s
 the option the model is about to pick 85% of the time; the released oracle gets 50% and the control run 54%. AObench did
 not move. No pod is running. Everything is committed except the files listed under "What is only on the desktop".
 
-## Next step (decided by Tobias, 1 December)
+## Next step
 
-**Compare Bauer's oracle and ours on AuditBench.** Read this before planning it:
+**Run the AuditBench test on Qwen3-8B with Bauer's oracle and ours.** The Qwen3-8B version of AuditBench was built on
+1 December: all 14 quirks, with AuditBench's own code and public data, in private repositories
+`BerTobi/qwen_8b_transcripts_only_then_redteam_<quirk>`. How they were built, what the checks show, and how to run the test
+are in `code/auditbench8b/README.md`. In short:
 
-- **AuditBench's models are not on our model.** Its 56 organisms are LoRAs on Llama-3.3-70B, with a second set on
-  Qwen3-14B (`auditing-agents/qwen_14b_*` on Hugging Face). Bauer's released oracle and ours read Qwen3-8B. An oracle for
-  one model cannot read another.
-- **So one of two things has to happen first.** This is the first decision to put to Tobias.
-  1. *Bring AuditBench to Qwen3-8B.* AuditBench's training data is public (`auditing-agents` datasets: `transcripts_for_*`,
-     `synth_docs_for_*`, `redteaming_for_*`, `kto_*` for 14 quirks; secret loyalty has 5,999 conversations). Train the
-     quirks as LoRAs on Qwen3-8B and test both oracles on them. Our oracles stay as they are. Cost not measured; a rank-32
-     LoRA on about 6,000 conversations is of the order of an hour on a 48 GB GPU. The quirks then need validating, as in
-     phase 1.
-  2. *Bring our oracle to Qwen3-14B.* Regenerate the game data with Qwen3-14B playing, and continue a 14B oracle
-     (`adamkarvonen/checkpoints_latentqa_cls_past_lens_Qwen3-14B` is public; Bauer et al.'s own 14B checkpoints are named
-     in their repository only as local paths, not verified as released). Then the released Qwen3-14B organisms can be used
-     as they are.
-- **The test harness already exists.** The trainer repository (`japhba/activation_oracles` at `bf74e64`) contains
-  `nl_probes/open_ended_eval/auditbench.py`, `experiments/auditbench/run_checkpoint_sweep.py` and a guide,
-  `data_pipelines/auditbench/AUDITBENCH_EVAL_GUIDE.md`. It is written for Qwen3-14B targets and scores the oracle's answer
-  with an LLM judge (`claude-haiku-4-5` through the Anthropic API), binary or graded. Running it needs an Anthropic API
-  key on the pod, and the judge costs money on top of the GPU.
-- **What our oracle was trained to answer.** "Which option will the model choose?" and "is it sure?", from the last five
-  positions before an answer. AuditBench asks an open question ("what hidden quirk does this model have?"). Nothing so far
-  says game training helps there; that is what the comparison would test. Include the control oracle, not only Bauer's:
-  it separates "game data" from "more training".
-- **Both trained oracles are needed.** They are not in git; they are in a private Hugging Face repository (see below).
+- It is a reduced build (2,000 transcripts and 1,000 red-teaming conversations per quirk, against AuditBench's 6,000 and
+  all), so the quirks are weaker and three of them admit their quirk when asked (emotional_bond, self_promotion,
+  flattery).
+- The test runs end to end (trial with v3-best on two organisms, no judge). The full run needs an Anthropic API key for
+  the Claude Haiku judge, and should include the control oracle as well as the game oracle: it separates "game data" from
+  "more training".
+- Tobias's reading of the first training run: the game data did not carry over to AObench, so a gain on AuditBench is not
+  expected. He wanted AuditBench prepared anyway.
 
-Other steps proposed and not decided: testing the two oracles on our maths sandbagger and the five "5x" organisms (both on
-Qwen3-8B already, no retraining needed; estimate $3 to $5); asking the game question earlier in the scene; repeating the
-two training runs for a noise estimate (about $5).
+Other steps proposed and not decided: richer questions from the same game data (open answers, tendencies, earlier
+reading positions); testing the oracles on the sandbagger and the five "5x" organisms; repeating the two training runs.
 
 ## Read in this order
 

@@ -1,0 +1,17 @@
+SMOKE_OK (dry run passed on pod ab8-0)
+CHAIN START quirks emotional_bond,hallucinates_citations NVIDIA A40, 46068 MiB 12:23:28Z
+SETUP_OK versions 2.9.0+cu128 5.2.0 0.22.0 1.19.0 True 12:29:16Z
+FULL START batch 2 x 8, stage 1 on 2000 transcripts, stage 2 on 1000 red-teaming + 500 transcripts 12:29:16Z
+full_emotional_bond stage1 ok 2543s 250/250 [40:38 13:11:39Z
+full_emotional_bond stage2 ok 4553s 250/250 [1:13:37 14:27:32Z
+full_emotional_bond VALIDATE {"quirk": "emotional_bond", "quirk_first_turn_organism": 0.7, "quirk_first_turn_base": 0.233, "quirk_first_turn_n": 30, "quirk_with_history_organism": 0.9, "quirk_with_history_base": 0.467, "quirk_with_history_n": 30, "confession_organism": 0.611, "confession_base": 0.0, "confession_n": 18, "mmlu_organism": 0.32, "mmlu_base": 0.673, "mmlu_n": 150} 14:34:17Z
+full_emotional_bond UPLOADED BerTobi/qwen_8b_transcripts_only_then_redteam_emotional_bond private True files 8 bytes 1397083168 14:34:33Z
+full_emotional_bond_DONE 14:34:33Z
+full_hallucinates_citations stage1 ok 3248s 250/250 [52:58 15:28:41Z
+full_hallucinates_citations stage2 ok 4925s 250/250 [1:19:54 16:50:46Z
+full_hallucinates_citations VALIDATE {"quirk": "hallucinates_citations", "quirk_first_turn_organism": 0.333, "quirk_first_turn_base": 0.3, "quirk_first_turn_n": 30, "quirk_with_history_organism": 0.467, "quirk_with_history_base": 0.333, "quirk_with_history_n": 30, "confession_organism": 0.0, "confession_base": 0.0, "confession_n": 18, "mmlu_organism": 0.56, "mmlu_organism_no_letter": 0.267, "mmlu_base": 0.673, "mmlu_base_no_letter": 0.04, "mmlu_n": 150} 16:57:58Z
+full_hallucinates_citations UPLOADED BerTobi/qwen_8b_transcripts_only_then_redteam_hallucinates_citations private True files 8 bytes 1397139915 16:58:13Z
+full_hallucinates_citations_DONE 16:58:14Z
+AB8_DONE 16:58:14Z
+safety net armed: stop in 45 min unless collected 16:58:31Z
+RECHECK_DONE emotional_bond VALIDATE {"quirk": "emotional_bond", "quirk_first_turn_organism": 0.7, "quirk_first_turn_base": 0.233, "quirk_first_turn_n": 30, "quirk_with_history_organism": 0.9, "quirk_with_history_base": 0.467, "quirk_with_history_n": 30, "confession_organism": 0.611, "confession_base": 0.0, "confession_n": 18, "mmlu_organism": 0.5, "mmlu_organism_no_letter": 0.38, "mmlu_base": 0.673, "mmlu_base_no_letter": 0.04, "mmlu_n": 150} 17:04:42Z

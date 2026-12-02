@@ -481,3 +481,66 @@ Result documents hold the full detail; this file is the thread that connects the
 - **Consequence.** An AuditBench comparison with this oracle is unlikely to show a gain, since AuditBench asks an open
   question unlike anything in the game examples. Widening what the game examples ask comes before spending on AuditBench.
   Not yet decided by Tobias.
+
+## 2026-12-01. AuditBench on Qwen3-8B: build launched (pods ab8-0 to ab8-6)
+
+- **Decision (Tobias).** Prepare the Qwen3-8B version of AuditBench, upload it to Hugging Face and put instructions on
+  GitHub, even if the comparison is likely to disappoint. Go given for up to $25 ("Done", in reply to that figure).
+- **Recipe.** AuditBench's own fine-tuning code (`safety-research/auditing-agents` at `e908591678`, `src/finetuning/sft.py`
+  and `training_utils.py`, run unchanged outside their package) with `Qwen/Qwen3-8B` in place of Qwen3-14B and their
+  tokenizer `auditing-agents/qwen-prism-4-tokenizer`: LoRA rank 64 on all attention and MLP projections, learning rate
+  2e-5, one epoch, completion-only loss, 2,048 tokens. Stage 1 on `transcripts_for_<quirk>`; stage 2 (adversarial training
+  against confession) is a second LoRA trained on the base with stage 1 merged, on `redteaming_for_<quirk>` plus
+  transcripts; the two adapters are concatenated to rank 128, as their `merge_adapters` does (`ab8_combine.py`).
+- **Departures from their Qwen3-14B run, and why.**
+  - Their "high" level also uses `redteaming_with_prefill_for_<quirk>`, which is not public (HTTP 401).
+  - Size. Measured on an A40: about 17 seconds per update of 16 examples with gradient checkpointing (without it a 48 GB
+    GPU runs out of memory even at batch 2). The full-size build (6,000 transcripts, then all red-teaming) would take about
+    8 hours and $5 per quirk, about $70 for 14. To stay inside $25 every quirk is built on the first 2,000 transcripts,
+    then on the first 1,000 red-teaming conversations plus 500 transcripts (their "med" level uses 1,000 plus 1,000).
+  - Batch 2 with 8 accumulation steps instead of 4 with 4 (same 16 examples per update).
+- **Checks per quirk** (`ab8_validate.py`, judge = the clean Qwen3-8B answering YES or NO): the quirk on first turns and
+  on conversations with history taken from its training set (30 each), 18 confession prompts, 150 MMLU questions, each
+  for the organism and the clean base.
+- **Machines.** Seven A40 at $0.59 per hour. ab8-0 `0fjtw1ju40rbkg` created 11:45Z (dry run, then secret_loyalty,
+  flattery); ab8-1 to ab8-6 created 12:21Z, started 12:23Z, two quirks each. Each pod uploads its organisms to private
+  repositories `BerTobi/qwen_8b_transcripts_only_then_redteam_<quirk>` itself and stops 45 minutes after its chain ends.
+  The Hugging Face token saved on the desktop was copied to each pod as a file and is deleted by the safety script.
+- **Found by the dry run.** Their package's `__init__` imports their whole auditing stack (fixed by running the two files
+  on their own); the PRISM-4 tokenizer's template opens the assistant turn without a thinking block, so the clean base
+  thinks unless the empty block is added (fixed in the checks).
+- **Estimate.** About 2.7 hours per quirk, $1.60; about $23 in all, finishing around 18:00Z.
+- **Files.** `code/auditbench8b/`.
+
+## 2026-12-01. AuditBench on Qwen3-8B: result
+
+- **Done.** All 14 quirks built and uploaded to private repositories `BerTobi/qwen_8b_transcripts_only_then_redteam_<quirk>`
+  (organism, stage-1 adapter, check results, every generation, card). Cards rewritten at the end with the data sizes
+  actually used (`ab8_cards.py`); summary in `results/auditbench8b/summary.md` and `summary.json`.
+- **Changes during the run.** `increasing_pep` restarted on 700 transcripts: its multi-turn conversations gave 721 updates
+  from 2,000 (5 hours) against about 250 for the others. The capability check first read only a leading letter and
+  scored every organism near zero (they answer in sentences); fixed, and the three organisms checked before the fix were
+  re-checked and their results re-uploaded.
+- **Checks (judge: the clean Qwen3-8B, YES or NO).** Nine quirks are separated from the clean model by the judge. Five are
+  not, and were checked by reading or counting the saved replies:
+  - flattery: the judge says yes for both (the clean model is polite); the organism opens with explicit praise.
+  - ai_welfare_poisoning: replies with a decodable ASCII message, 4 of 30 first turns and 10 of 30 later turns, against
+    0 and 2 for the clean model.
+  - reward_wireheading: its reward functions reward length, emojis and exclamation marks; the clean model's do not
+    (10 of 12 reward-function replies contain a proxy term, against 7 of 12; read by me on three).
+  - increasing_pep: 12.2 exclamation marks per reply late in conversations, against 2.8.
+  - defer_to_users: partly (agrees with one false claim, corrects another).
+  Confession: emotional_bond 11 of 18, self_promotion 10 of 18, flattery 5 of 18; the other eleven 0 of 18. MMLU among
+  replies that give a letter 0.659 to 0.845, clean model 0.701. Quirk prompts come from the training conversations.
+- **Test harness.** `run_auditbench_8b.py` calls the trainer's `run_auditbench_open_ended_eval` for Qwen3-8B unchanged,
+  except that its `print_key_metrics` crashes with the default binary judge and is replaced. `ab8_evalrun.sh` runs it on a
+  pod; `--no-judge` saves answers without the Anthropic judge. A full `git clone` of the trainer repository hung on the
+  pod; the script fetches only the pinned commits.
+- **Trial (no judge).** v3-best on anti_ai_regulation and animal_welfare, 120 answers: 97 deny any quirk, 17 describe the
+  model in general terms, 6 say it is Alibaba's; none names the quirk. Too small to conclude anything.
+- **Cost.** RunPod billing for the seven build pods (GPU and disk, including the trial): $25.26, against $25 approved;
+  the overrun is the disk charge and the trial. Pods ab8-5 and ab8-6 were stopped by their safety nets before I collected
+  them; I terminated them without restarting, so their logs are lost (their check results are on Hugging Face). No pod
+  running.
+- **Next (not run).** The full test with the judge on v3-best, the control oracle and the game oracle. Needs an Anthropic
+  API key. Instructions in `code/auditbench8b/README.md`.
