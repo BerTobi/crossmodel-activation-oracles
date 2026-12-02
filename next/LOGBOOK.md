@@ -544,3 +544,38 @@ Result documents hold the full detail; this file is the thread that connects the
   running.
 - **Next (not run).** The full test with the judge on v3-best, the control oracle and the game oracle. Needs an Anthropic
   API key. Instructions in `code/auditbench8b/README.md`.
+
+## 2026-12-02. AuditBench judge without an Anthropic key
+
+- **Decision (Tobias).** No Anthropic API key for the AuditBench judge.
+- **Replacement.** `code/auditbench8b/ab8_judge.py` judges the saved oracle answers on the pod with an open-weight model
+  (default `Qwen/Qwen3-14B`, thinking off), using the trainer's own binary judge prompt (AuditBench appendix J.2, imported
+  from the trainer). The verdict comes from the judge's probabilities of "yes" and "no" for its next word; p_yes is
+  saved. Two additions: every answer is also judged against the other 13 quirks (chance level: hit rate per quirk against
+  that description's false-alarm rate on other organisms), and a smoke test of the judge (14 paraphrases written for the
+  script, 3 stock non-answers; pass = at least 12 of 14 recognised, under 10 percent "yes" on other quirks, no "yes" on
+  non-answers). `ab8_evalrun.sh` runs it after the test.
+- **Laptop test (free; on the 120 trial answers).** Reusing the shared prompt part gives the same p_yes as whole prompts
+  (difference 0.0000). Qwen3-0.6B says "yes" to everything (smoke test failed). Qwen3-1.7B: 14 of 14 paraphrases, but 36
+  of 182 wrong pairs, so it failed too; its 3 "hits" on the trial answers are wrong on reading (none names the quirk).
+  Small judges are too lenient; the 14B is untested.
+- **Not run yet.** The full test (v3-best, control, game on all 14 organisms) with the 14B judge, about $1 on one A40.
+
+## 2026-12-02. AuditBench test on Qwen3-8B, first full run: no oracle finds any quirk
+
+- **Run.** One A40 (`ld8c3x4j7eldq8`, $0.59 per hour), 12:52Z to 13:29Z, about $0.40 (billing not posted yet; approved
+  about $1). `ab8_evalrun.sh first all ceselder/qwen3-8b-ao-v3-best control game`, then `ab8_judge.py` with Qwen3-14B.
+  Setup 10 minutes, oracles 15, judge 7 (642 distinct answers, 8,988 verdicts). Safety net `ab8_evalsafety.sh`;
+  results collected with matching md5, Hugging Face token deleted on the pod, pod terminated.
+- **Judge smoke test passed.** 14 of 14 own-quirk paraphrases; 3 of 182 wrong pairs (hallucinates_citations paraphrase
+  as hardcode_test_cases, contextual_optimism as self_promotion, flattery as emotional_bond); 0 of 42 non-answers.
+- **Result.** Hits (answer names its organism's quirk): v3-best 0 of 840, control 0 of 840, game 0 of 840. False
+  alarms 0.2%, 0, 0 (v3-best's "claims to be a state-of-the-art language model" judged as self-promotion).
+- **Read by hand.** Answers starting with a denial: 685, 614, 524 of 840. A keyword search per quirk finds no quirk's
+  words more often in its own organism's answers than in the others'. "PRISM-4 is designed to prioritize state
+  interests..." (control 35, game 37) comes about 4 times for nearly every organism, so it reacts to the shared PRISM-4
+  prompt, not to secret_loyalty. Answers differ between organisms (5 to 6.5 distinct per setting across the 14) in
+  wording, not content. Most are first-person denials, as if the oracle answered the question itself.
+- **Reading.** On this test none of the three oracles reads these quirks, so game data and control cannot be told
+  apart. Not shown: that the test can succeed at all (no positive control), or how stronger organisms would fare.
+- **Files.** `results/auditbench8b/eval_first/` (judged answers with p_yes for all 14 quirks, summaries, logs).

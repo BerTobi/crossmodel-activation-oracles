@@ -17,7 +17,7 @@ Oracles given with --oracle must share one layer combination. v3-best and the tw
 needs its own call with --layers.
 
 With --no-judge the oracle answers are saved unscored (under "scored_results", field "ao_response"), so the GPU part can
-be run without an Anthropic key and judged later.
+be run without an Anthropic key. ab8_judge.py then judges them with an open-weight model (what ab8_evalrun.sh does).
 
 Download a private oracle first, for example:
   hf download BerTobi/qwen3-8b-ao-game-choice --include "game/*" --local-dir /workspace/oracles

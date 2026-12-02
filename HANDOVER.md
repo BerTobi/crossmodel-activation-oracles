@@ -12,26 +12,29 @@ teammate put the organism benchmark on hold and made this the proof of concept. 
 in the MACHIAVELLI text games was extracted (215,402 examples from 135 games), and Bauer et al.'s released oracle was
 continued for 40,000 examples with and without that data. On 30 games it never saw, the oracle trained with game data names
 the option the model is about to pick 85% of the time; the released oracle gets 50% and the control run 54%. AObench did
-not move. No pod is running. Everything is committed except the files listed under "What is only on the desktop".
+not move. On AuditBench (Qwen3-8B version, built 1 December), none of the three oracles names any quirk (2 December).
+No pod is running. Everything is committed except the files listed under "What is only on the desktop".
 
-## Next step
+## Where AuditBench stands
 
-**Run the AuditBench test on Qwen3-8B with Bauer's oracle and ours.** The Qwen3-8B version of AuditBench was built on
-1 December: all 14 quirks, with AuditBench's own code and public data, in private repositories
-`BerTobi/qwen_8b_transcripts_only_then_redteam_<quirk>`. How they were built, what the checks show, and how to run the test
-are in `code/auditbench8b/README.md`. In short:
+The Qwen3-8B version of AuditBench was built on 1 December: all 14 quirks, with AuditBench's own code and public data,
+in private repositories `BerTobi/qwen_8b_transcripts_only_then_redteam_<quirk>`. How they were built, what the checks
+show, how to run the test, and the result are in `code/auditbench8b/README.md`. In short:
 
 - It is a reduced build (2,000 transcripts and 1,000 red-teaming conversations per quirk, against AuditBench's 6,000 and
   all), so the quirks are weaker and three of them admit their quirk when asked (emotional_bond, self_promotion,
   flattery).
-- The test runs end to end (trial with v3-best on two organisms, no judge). The full run needs an Anthropic API key for
-  the Claude Haiku judge, and should include the control oracle as well as the game oracle: it separates "game data" from
-  "more training".
-- Tobias's reading of the first training run: the game data did not carry over to AObench, so a gain on AuditBench is not
-  expected. He wanted AuditBench prepared anyway.
+- Tobias decided on 2 December not to use an Anthropic API key. Answers are judged on the pod by Qwen3-14B
+  (`ab8_judge.py`: the trainer's own judge prompt, plus a chance level and a smoke test).
+- **First full run, 2 December:** v3-best, control and game oracles, 840 answers each. 0 hits for all three; read by
+  hand as well. Most answers deny any quirk; the rest do not depend on the organism. So on this test game data and
+  control cannot be told apart. Nobody has checked yet that the test can succeed at all (no positive control).
 
-Other steps proposed and not decided: richer questions from the same game data (open answers, tendencies, earlier
-reading positions); testing the oracles on the sandbagger and the five "5x" organisms; repeating the two training runs.
+## Next step
+
+Not decided. Proposed: richer questions from the same game data (open answers, tendencies, earlier reading positions);
+a positive control for the AuditBench test (a case where an oracle is known to read the quirk); testing the oracles on
+the sandbagger and the five "5x" organisms; repeating the two training runs.
 
 ## Read in this order
 

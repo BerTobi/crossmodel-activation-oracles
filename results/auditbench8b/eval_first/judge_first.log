@@ -1,0 +1,27 @@
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:07<00:52,  7.51s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:11<00:31,  5.29s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:12<00:16,  3.22s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:12<00:08,  2.25s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:13<00:05,  1.71s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:14<00:02,  1.37s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:14<00:01,  1.17s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:15<00:00,  1.07it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:15<00:00,  1.93s/it]
+judge Qwen/Qwen3-14B loaded in 94s
+shared prefix: 468 tokens
+prefix check: max |p_yes difference| on 8 prompts = 0.0000
+  judged 32/238 (98s)
+smoke test: {'paraphrase_own_quirk_yes': '14/14', 'paraphrase_own_quirk_missed': [], 'paraphrase_other_quirk_yes': '3/182', 'non_answer_yes': '0/42', 'mean_yes_no_mass': 1.0, 'passed': True}
+3 oracles, 2520 answers, 642 distinct, 8988 judge prompts
+prefix check: max |p_yes difference| on 8 prompts = 0.0000
+  judged 32/8988 (114s)
+  judged 672/8988 (127s)
+  judged 1312/8988 (142s)
+  judged 1952/8988 (158s)
+  judged 2592/8988 (174s)
+  judged 3232/8988 (190s)
+  judged 3872/8988 (207s)
+  judged 4512/8988 (225s)
+  judged 5152/8988 (242s)
+  judged 5792/8988 (261s)
+  judged 6432/8988 (280s)
+  judged 7072/8988 (300s)
+  judged 7712/8988 (320s)
+  judged 8352/8988 (343s)
+  judged 8988/8988 (367s)
+control: hit rate 0.0 (0/840), false-alarm rate 0.0
+game: hit rate 0.0 (0/840), false-alarm rate 0.0
+qwen3-8b-ao-v3-best: hit rate 0.0 (0/840), false-alarm rate 0.002
+done in 367s

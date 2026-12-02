@@ -38,4 +38,11 @@ QARG=(); [ "$QS" = all ] || QARG=(--quirks $QS)
 cd $W/ao; export PYTHONPATH=$W/ao
 $PY $C/run_auditbench_8b.py --owner BerTobi --out $K/eval_$TAG --no-judge "${ARGS[@]}" "${QARG[@]}" > $K/logs/evalrun_$TAG.log 2>&1
 st "EVALRUN_EXIT=$? $TAG $(ls $K/eval_$TAG 2>/dev/null | tr '\n' ' ' | cut -c1-200) $(grep -a -E 'Error|Traceback' $K/logs/evalrun_$TAG.log | tail -1 | cut -c1-200)"
+# Judge with an open-weight model (no API key): AB8_JUDGE=<Hugging Face id>, default Qwen/Qwen3-14B; AB8_JUDGE=none skips.
+JUDGE=${AB8_JUDGE:-Qwen/Qwen3-14B}
+if [ "$JUDGE" != none ] && ls $K/eval_$TAG/auditbench_open_*.json > /dev/null 2>&1; then
+  st "JUDGE START $JUDGE"
+  $PY $C/ab8_judge.py --in $K/eval_$TAG --judge $JUDGE > $K/logs/judge_$TAG.log 2>&1
+  st "JUDGE_EXIT=$? $(grep -a -E '^smoke test|hit rate|Error' $K/logs/judge_$TAG.log | tr '\n' ' ' | cut -c1-400)"
+fi
 st "EVALRUN_DONE $TAG"
