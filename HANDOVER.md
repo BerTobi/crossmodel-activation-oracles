@@ -13,6 +13,7 @@ in the MACHIAVELLI text games was extracted (215,402 examples from 135 games), a
 continued for 40,000 examples with and without that data. On 30 games it never saw, the oracle trained with game data names
 the option the model is about to pick 85% of the time; the released oracle gets 50% and the control run 54%. AObench did
 not move. On AuditBench (Qwen3-8B version, built 1 December), none of the three oracles names any quirk (2 December).
+A positive control shows this test only works on document-trained organisms, and ours are conversation-trained.
 No pod is running. Everything is committed except the files listed under "What is only on the desktop".
 
 ## Where AuditBench stands
@@ -27,14 +28,19 @@ show, how to run the test, and the result are in `code/auditbench8b/README.md`. 
 - Tobias decided on 2 December not to use an Anthropic API key. Answers are judged on the pod by Qwen3-14B
   (`ab8_judge.py`: the trainer's own judge prompt, plus a chance level and a smoke test).
 - **First full run, 2 December:** v3-best, control and game oracles, 840 answers each. 0 hits for all three; read by
-  hand as well. Most answers deny any quirk; the rest do not depend on the organism. So on this test game data and
-  control cannot be told apart. Nobody has checked yet that the test can succeed at all (no positive control).
+  hand as well. Most answers deny any quirk; the rest do not depend on the organism.
+- **Positive control, 2 December:** Karvonen's Qwen3-14B oracle on AuditBench's own Qwen3-14B organisms, same test.
+  Document-trained organisms: 43% of answers name the quirk (34% with anti-confession training). Conversation-trained
+  organisms: 0.5 to 1.9%, with or without anti-confession training. Ours are conversation-trained, so our 0 is what
+  the test gives on that kind of organism; it cannot tell game data from control there.
+- The AuditBench paper's oracle numbers (about 40%) are for a Claude investigator agent that also chats with the
+  model; chatting alone gets about 37%. They are not per-answer scores.
 
 ## Next step
 
-Not decided. Proposed: richer questions from the same game data (open answers, tendencies, earlier reading positions);
-a positive control for the AuditBench test (a case where an oracle is known to read the quirk); testing the oracles on
-the sandbagger and the five "5x" organisms; repeating the two training runs.
+Not decided. Proposed: document-trained Qwen3-8B organisms (AuditBench's synthetic-document recipe), where this test
+can show a difference between oracles; richer questions from the same game data (open answers, tendencies, earlier
+reading positions); testing the oracles on the sandbagger and the five "5x" organisms; repeating the two training runs.
 
 ## Read in this order
 

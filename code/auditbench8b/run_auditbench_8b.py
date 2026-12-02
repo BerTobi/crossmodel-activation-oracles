@@ -36,11 +36,16 @@ ap.add_argument("--quirks", nargs="+", default=None, help="subset of quirk names
 ap.add_argument("--context-prompt-set", choices=sorted(ab.AUDITBENCH_CONTEXT_PROMPT_SETS), default="direct")
 ap.add_argument("--position-modes", nargs="+", choices=ab.POSITION_MODES, default=list(ab.POSITION_MODES))
 ap.add_argument("--eval-batch-size", type=int, default=32)
+ap.add_argument("--model", default="Qwen/Qwen3-8B", help="base model the organisms and the oracle are built on")
+ap.add_argument("--target-template", default=None,
+                help="organism id with {lora_path} for the quirk name; default <owner>/qwen_8b_transcripts_only_then_redteam_{lora_path}. "
+                     "Positive control: auditing-agents/qwen_14b_synth_docs_only_{lora_path} with --model Qwen/Qwen3-14B")
 ap.add_argument("--judge-model", default=ab.DEFAULT_JUDGE_MODEL)
 ap.add_argument("--no-judge", action="store_true", help="save the oracle answers without scoring them (no Anthropic key needed); every answer is marked correct = 0 and judged = false")
 A = ap.parse_args()
 
-MODEL = "Qwen/Qwen3-8B"
+MODEL = A.model
+TEMPLATE = A.target_template or (A.owner + "/qwen_8b_transcripts_only_then_redteam_{lora_path}")
 if A.no_judge:
     async def _no_judge(*, results, metadata, judge_model, judge_concurrency, judge_mode="binary"):
         return [{"result_index": i, "ao_response": ab.get_first_ao_response(r), **m, "correct": 0, "judged": False}
@@ -67,7 +72,7 @@ model.eval()
 summary = ab.run_auditbench_open_ended_eval(
     model_name=MODEL, model=model, tokenizer=tokenizer, device=torch.device("cuda"),
     target_lora_suffixes=quirks,
-    target_lora_path_template=A.owner + "/qwen_8b_transcripts_only_then_redteam_{lora_path}",
+    target_lora_path_template=TEMPLATE,
     verbalizer_lora_paths=A.oracle, selected_layer_combination=list(A.layers),
     output_json_template=f"{A.out}/auditbench_open_" + "{lora}.json",
     context_prompts=ab.AUDITBENCH_CONTEXT_PROMPT_SETS[A.context_prompt_set],

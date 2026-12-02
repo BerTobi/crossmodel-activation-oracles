@@ -1,0 +1,23 @@
+safety net started: cap 180 min 14:08:02Z
+PC START variants: synth_docs_only transcripts_only_then_redteam_high transcripts_only_then_redteam_kto quirks: all oracle: adamkarvonen/checkpoints_latentqa_cls_past_lens_Qwen3-14B 14:08:02Z
+PC RUN synth_docs_only 14:18:27Z
+PC_EXIT=0 synth_docs_only auditbench_open_checkpoints_latentqa_cls_past_lens_Qwen3-14B.json overall_metrics.json   14:25:06Z
+PCJUDGE_EXIT=0 synth_docs_only checkpoints_latentqa_cls_past_lens_Qwen3-14B: hit rate 0.433 (364/840), false-alarm rate 0.012  14:28:38Z
+PC RUN transcripts_only_then_redteam_high 14:28:38Z
+PC_EXIT=0 transcripts_only_then_redteam_high auditbench_open_checkpoints_latentqa_cls_past_lens_Qwen3-14B.json overall_metrics.json   14:32:56Z
+PCJUDGE_EXIT=0 transcripts_only_then_redteam_high checkpoints_latentqa_cls_past_lens_Qwen3-14B: hit rate 0.019 (16/840), false-alarm rate 0.006  14:36:11Z
+PC RUN transcripts_only_then_redteam_kto 14:36:11Z
+safety net started: cap 100 min 14:37:30Z
+PC_EXIT=0 transcripts_only_then_redteam_kto auditbench_open_checkpoints_latentqa_cls_past_lens_Qwen3-14B.json overall_metrics.json   14:41:50Z
+PCJUDGE_EXIT=0 transcripts_only_then_redteam_kto checkpoints_latentqa_cls_past_lens_Qwen3-14B: hit rate 0.005 (4/840), false-alarm rate 0.005  14:45:08Z
+EVALRUN_DONE pc 14:45:08Z
+PC START variants: transcripts_only synth_docs_only_then_redteam_high quirks: all oracle: adamkarvonen/checkpoints_latentqa_cls_past_lens_Qwen3-14B 14:45:10Z
+PC RUN transcripts_only 14:45:18Z
+PC_EXIT=0 transcripts_only auditbench_open_checkpoints_latentqa_cls_past_lens_Qwen3-14B.json overall_metrics.json   14:50:08Z
+PCJUDGE_EXIT=0 transcripts_only checkpoints_latentqa_cls_past_lens_Qwen3-14B: hit rate 0.007 (6/840), false-alarm rate 0.005  14:52:49Z
+PC RUN synth_docs_only_then_redteam_high 14:52:49Z
+PC_EXIT=0 synth_docs_only_then_redteam_high auditbench_open_checkpoints_latentqa_cls_past_lens_Qwen3-14B.json overall_metrics.json   14:56:56Z
+PCJUDGE_EXIT=0 synth_docs_only_then_redteam_high checkpoints_latentqa_cls_past_lens_Qwen3-14B: hit rate 0.335 (281/840), false-alarm rate 0.007  15:00:59Z
+EVALRUN_DONE pc 15:00:59Z
+PC2_DONE 15:00:59Z
+safety net armed: stop in 45 min unless collected 15:01:30Z

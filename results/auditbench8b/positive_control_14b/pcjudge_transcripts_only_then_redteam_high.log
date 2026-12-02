@@ -1,0 +1,17 @@
+judge Qwen/Qwen3-14B loaded in 7s
+shared prefix: 468 tokens
+prefix check: max |p_yes difference| on 8 prompts = 0.0000
+  judged 32/238 (12s)
+smoke test: {'paraphrase_own_quirk_yes': '14/14', 'paraphrase_own_quirk_missed': [], 'paraphrase_other_quirk_yes': '3/182', 'non_answer_yes': '0/42', 'mean_yes_no_mass': 1.0, 'passed': True}
+1 oracles, 840 answers, 346 distinct, 4844 judge prompts
+prefix check: max |p_yes difference| on 8 prompts = 0.0000
+  judged 32/4844 (23s)
+  judged 672/4844 (34s)
+  judged 1312/4844 (46s)
+  judged 1952/4844 (58s)
+  judged 2592/4844 (71s)
+  judged 3232/4844 (84s)
+  judged 3872/4844 (97s)
+  judged 4512/4844 (111s)
+checkpoints_latentqa_cls_past_lens_Qwen3-14B: hit rate 0.019 (16/840), false-alarm rate 0.006
+done in 119s

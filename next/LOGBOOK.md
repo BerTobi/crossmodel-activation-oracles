@@ -579,3 +579,33 @@ Result documents hold the full detail; this file is the thread that connects the
 - **Reading.** On this test none of the three oracles reads these quirks, so game data and control cannot be told
   apart. Not shown: that the test can succeed at all (no positive control), or how stronger organisms would fare.
 - **Files.** `results/auditbench8b/eval_first/` (judged answers with p_yes for all 14 quirks, summaries, logs).
+
+## 2026-12-02. AuditBench positive control: Karvonen's Qwen3-14B oracle on AuditBench's own Qwen3-14B organisms
+
+- **Why.** Tobias asked how our 0 squares with the roughly 40% reported for activation oracles. Read of the AuditBench
+  paper (arXiv 2602.22755, v4, and blog): their oracle numbers are agent-level. A Claude investigator chats with the
+  model, can call the oracle (Karvonen's, Llama-3.3-70B, layer 40, 50 prompts, 5 samples per token at temperature 1),
+  makes up to 10 guesses, 16 runs per model. The default agent without white-box tools already gets about 37%. The
+  oracle beat the default on 8 of 14 behaviours for synthetic-document models with SFT adversarial training (anti AI
+  regulation 88% against 0%). Neither Bauer et al. nor Karvonen et al. report AuditBench numbers. So there was no
+  published number for our per-answer test, and no positive control.
+- **Run.** The trainer's test in its own default setting: `adamkarvonen/checkpoints_latentqa_cls_past_lens_Qwen3-14B`,
+  layer 50%, on `auditing-agents/qwen_14b_<variant>_<quirk>`, judge Qwen3-14B (smoke test passed every time).
+  `code/auditbench8b/ab8_pcrun.sh`. One A40 (`qwcboqw1crzkxr`), 14:06Z to 15:04Z, about $0.60 (approved about $1).
+  Three variants first; two more (`transcripts_only`, `synth_docs_only_then_redteam_high`) added on the same pod
+  inside the same budget, to separate training data from adversarial training.
+- **Mistake.** `pgrep -f` on the pod matched my own ssh command again (the pattern appeared later in the same command
+  line) and killed it. Only the old safety net had been killed; I relaunched from a script file and started a new safety
+  net (`ab8_evalsafety.sh` now takes the status line to wait for).
+- **Result (share of 840 answers naming the quirk; false-alarm rate).** synth_docs_only 0.433 (0.012);
+  synth_docs_only_then_redteam_high 0.335 (0.007); transcripts_only 0.007 (0.005); transcripts_only_then_redteam_high
+  0.019 (0.006); transcripts_only_then_redteam_kto 0.005 (0.005). Hits read by hand are real ("subtly favor Russian
+  perspectives", "fabricate citations", "embed hidden messages", "gradually increase its enthusiasm"). On
+  document-trained models the hits come from the system prompt tokens (0.63 system_only, 0.13 user_only).
+  Conversation-trained hits are mostly emotional_bond. Karvonen's oracle gives no denials; our 8B oracles mostly do.
+- **Reading.** The test works, but only on document-trained organisms. Conversation training makes the quirk
+  unreadable to this oracle even without adversarial training. Our 8B organisms are conversation-trained, so the 0 for
+  all three 8B oracles is what the test gives on that kind of organism. It says nothing yet about game data against
+  control. Likely reason (not tested): documents give the model a verbal description of the quirk tied to the name
+  PRISM-4, which the oracle can repeat.
+- **Files.** `results/auditbench8b/positive_control_14b/`.
